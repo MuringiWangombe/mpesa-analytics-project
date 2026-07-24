@@ -64,6 +64,43 @@ df["Details"] = (
 )
 
 # =====================================================
+# Rename columns for PostgreSQL
+# =====================================================
+
+# Rename the columns so they follow SQL naming conventions.
+# This makes importing into PostgreSQL much easier and
+# gives us consistent names throughout the project.
+
+df = df.rename(columns={
+    "Receipt No.": "receipt_no",
+    "Completion Time": "completion_time",
+    "Details": "details",
+    "Transaction Status": "transaction_status",
+    "Paid In": "paid_in",
+    "Withdrawn": "withdrawn",
+    "Balance": "balance"
+})
+
+# =====================================================
+# Remove commas from numeric columns
+# =====================================================
+
+# PostgreSQL expects numbers like 13820.00 instead of 13,820.00
+
+numeric_columns = [
+    "paid_in",
+    "withdrawn",
+    "balance"
+]
+
+for column in numeric_columns:
+    df[column] = (
+        df[column]
+        .astype(str)
+        .str.replace(",", "", regex=False)
+    )
+
+# =====================================================
 # Save the cleaned CSV
 # =====================================================
 
