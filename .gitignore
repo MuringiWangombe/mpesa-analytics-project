@@ -1,7 +1,20 @@
 
-# Ignore
-*.pdf
+# Private source data
 data/raw/
 data/processed/
-*.pdf
+
+# Ignore CSV files by default
 *.csv
+
+# Allow anonymised public datasets
+!data/public/
+!data/public/*.csv
+
+# Ignore PDF files
+*.pdf
+
+# Keep original Power BI report private
+powerbi/Dashboard/Analytics_report_final.pbix
+
+# Personal working drafts
+dafty drafts/

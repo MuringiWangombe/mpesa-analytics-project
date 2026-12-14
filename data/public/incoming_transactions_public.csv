@@ -1,0 +1,727 @@
+receipt_no,completion_time,paid_in,withdrawn,channel,details,transaction_type,account,account_name,transaction_direction,financial_treatment
+TXN_01038,2026-11-06 20:27:52,100,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_01046,2026-11-06 04:46:44,100,,M-Pesa,,Funds received,ACCOUNT_0366,ENTITY_0391,Incoming,Income
+TXN_01028,2026-11-06 02:29:25,100,,M-Pesa,,Funds received,ACCOUNT_0103,ENTITY_0148,Incoming,Income
+TXN_01031,2026-11-06 02:14:31,100,,M-Pesa,,Funds received,ACCOUNT_0304,ENTITY_0063,Incoming,Income
+TXN_01043,2026-11-06 02:08:54,100,,M-Pesa,,Funds received,ACCOUNT_0022,ENTITY_0079,Incoming,Income
+TXN_01026,2026-11-06 02:06:49,100,,M-Pesa,,Funds received,ACCOUNT_0342,ENTITY_0545,Incoming,Income
+TXN_01024,2026-11-06 01:10:43,100,,M-Pesa,,Funds received,ACCOUNT_0342,ENTITY_0545,Incoming,Income
+TXN_01001,2026-10-06 14:47:39,100,,M-Pesa,,Funds received,ACCOUNT_0378,ENTITY_0268,Incoming,Income
+TXN_01020,2026-10-06 13:34:51,100,,M-Pesa,,Funds received,ACCOUNT_0381,ENTITY_0432,Incoming,Income
+TXN_00983,2026-08-06 01:21:45,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00984,2026-08-06 00:22:21,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00987,2026-08-06 00:09:17,100,,M-Pesa,,Funds received,ACCOUNT_0324,ENTITY_0234,Incoming,Income
+TXN_00969,2026-08-06 00:07:31,100,,M-Pesa,,Funds received,ACCOUNT_0040,ENTITY_0367,Incoming,Income
+TXN_00939,2026-07-06 12:19:45,100,,M-Pesa,,Funds received,ACCOUNT_0389,ENTITY_0283,Incoming,Income
+TXN_00942,2026-07-06 03:45:52,100,,M-Pesa,,Funds received,ACCOUNT_0252,ENTITY_0232,Incoming,Income
+TXN_00961,2026-07-06 03:26:41,100,,M-Pesa,,Funds received,ACCOUNT_0108,ENTITY_0028,Incoming,Income
+TXN_00941,2026-07-06 03:09:36,100,,M-Pesa,,Funds received,ACCOUNT_0252,ENTITY_0232,Incoming,Income
+TXN_00967,2026-07-06 02:51:54,100,,M-Pesa,,Funds received,ACCOUNT_0272,ENTITY_0190,Incoming,Income
+TXN_00938,2026-07-06 02:51:22,100,,M-Pesa,,Funds received,ACCOUNT_0389,ENTITY_0283,Incoming,Income
+TXN_00948,2026-07-06 01:35:00,100,,M-Pesa,,Funds received,ACCOUNT_0002,ENTITY_0002,Incoming,Income
+TXN_00947,2026-07-06 01:18:54,100,,M-Pesa,,Funds received,ACCOUNT_0002,ENTITY_0002,Incoming,Income
+TXN_00957,2026-07-06 01:15:12,100,,M-Pesa,,Funds received,ACCOUNT_0320,ENTITY_0244,Incoming,Income
+TXN_00965,2026-07-06 01:11:17,100,,M-Pesa,,Funds received,ACCOUNT_0237,ENTITY_0473,Incoming,Income
+TXN_00956,2026-07-06 01:04:44,100,,M-Pesa,,Funds received,ACCOUNT_0381,ENTITY_0432,Incoming,Income
+TXN_00945,2026-07-06 01:00:12,100,,M-Pesa,,Funds received,ACCOUNT_0115,ENTITY_0427,Incoming,Income
+TXN_00959,2026-07-06 00:47:21,100,,M-Pesa,,Funds received,ACCOUNT_0257,ENTITY_0223,Incoming,Income
+TXN_00963,2026-07-06 00:45:04,100,,M-Pesa,,Funds received,ACCOUNT_0237,ENTITY_0473,Incoming,Income
+TXN_00946,2026-07-06 00:35:56,100,,M-Pesa,,Funds received,ACCOUNT_0002,ENTITY_0002,Incoming,Income
+TXN_00964,2026-07-06 00:20:36,100,,M-Pesa,,Funds received,ACCOUNT_0237,ENTITY_0473,Incoming,Income
+TXN_00960,2026-07-06 00:12:55,100,,M-Pesa,,Funds received,ACCOUNT_0271,ENTITY_0204,Incoming,Income
+TXN_00962,2026-07-06 00:10:04,100,,M-Pesa,,Funds received,ACCOUNT_0280,ENTITY_0075,Incoming,Income
+TXN_00937,2026-07-06 00:02:33,100,,M-Pesa,,Funds received,ACCOUNT_0032,ENTITY_0410,Incoming,Income
+TXN_00935,2026-06-06 23:59:09,100,,M-Pesa,,Funds received,ACCOUNT_0224,ENTITY_0092,Incoming,Income
+TXN_00936,2026-06-06 23:53:49,100,,M-Pesa,,Funds received,ACCOUNT_0224,ENTITY_0092,Incoming,Income
+TXN_00926,2026-06-06 02:38:20,100,,M-Pesa,,Funds received,ACCOUNT_0031,ENTITY_0119,Incoming,Income
+TXN_00934,2026-06-06 02:35:17,100,,M-Pesa,,Funds received,ACCOUNT_0026,ENTITY_0261,Incoming,Income
+TXN_00915,2026-04-06 23:55:40,100,,M-Pesa,,Funds received,ACCOUNT_0002,ENTITY_0002,Incoming,Income
+TXN_00914,2026-04-06 23:53:01,100,,M-Pesa,,Funds received,ACCOUNT_0264,ENTITY_0539,Incoming,Income
+TXN_00883,2026-03-06 22:39:42,100,,M-Pesa,,Funds received,ACCOUNT_0378,ENTITY_0268,Incoming,Income
+TXN_00884,2026-03-06 10:03:12,100,,M-Pesa,,Funds received,ACCOUNT_0020,ENTITY_0110,Incoming,Income
+TXN_00904,2026-03-06 08:39:13,100,,M-Pesa,,Funds received,ACCOUNT_0222,ENTITY_0451,Incoming,Income
+TXN_00902,2026-03-06 01:37:43,100,,M-Pesa,,Funds received,ACCOUNT_0222,ENTITY_0451,Incoming,Income
+TXN_00903,2026-03-06 01:36:39,100,,M-Pesa,,Funds received,ACCOUNT_0222,ENTITY_0451,Incoming,Income
+TXN_00913,2026-03-06 01:31:59,100,,M-Pesa,,Funds received,ACCOUNT_0237,ENTITY_0473,Incoming,Income
+TXN_00910,2026-03-06 01:09:51,100,,M-Pesa,,Funds received,ACCOUNT_0324,ENTITY_0234,Incoming,Income
+TXN_00908,2026-03-06 01:08:09,100,,M-Pesa,,Funds received,ACCOUNT_0350,ENTITY_0542,Incoming,Income
+TXN_00885,2026-03-06 00:17:09,100,,M-Pesa,,Funds received,ACCOUNT_0352,ENTITY_0465,Incoming,Income
+TXN_00912,2026-03-06 00:04:52,100,,M-Pesa,,Funds received,ACCOUNT_0295,ENTITY_0033,Incoming,Income
+TXN_00880,2026-02-06 03:21:40,100,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_00881,2026-02-06 03:06:09,100,,M-Pesa,,Funds received,ACCOUNT_0288,ENTITY_0421,Incoming,Income
+TXN_00872,2026-02-06 01:34:51,100,,M-Pesa,,Funds received,ACCOUNT_0081,ENTITY_0341,Incoming,Income
+TXN_00871,2026-01-06 19:59:31,100,,M-Pesa,,Funds received,ACCOUNT_0086,ENTITY_0235,Incoming,Income
+TXN_00864,2026-01-06 01:08:58,100,,M-Pesa,,Funds received,ACCOUNT_0103,ENTITY_0148,Incoming,Income
+TXN_00866,2026-01-06 00:20:06,100,,M-Pesa,,Funds received,ACCOUNT_0095,ENTITY_0553,Incoming,Income
+TXN_00846,2026-05-30 17:26:52,100,,M-Pesa,,Funds received,ACCOUNT_0266,ENTITY_0212,Incoming,Income
+TXN_00855,2026-05-30 03:29:05,100,,M-Pesa,,Funds received,ACCOUNT_0288,ENTITY_0421,Incoming,Income
+TXN_00856,2026-05-30 00:43:51,100,,M-Pesa,,Funds received,ACCOUNT_0288,ENTITY_0421,Incoming,Income
+TXN_00843,2026-05-29 23:42:02,100,,M-Pesa,,Funds received,ACCOUNT_0117,ENTITY_0453,Incoming,Income
+TXN_00844,2026-05-29 23:23:52,100,,M-Pesa,,Funds received,ACCOUNT_0003,ENTITY_0027,Incoming,Income
+TXN_00827,2026-05-29 04:33:20,100,,M-Pesa,,Funds received,ACCOUNT_0317,ENTITY_0355,Incoming,Income
+TXN_00829,2026-05-29 04:29:47,100,,M-Pesa,,Funds received,ACCOUNT_0317,ENTITY_0355,Incoming,Income
+TXN_00826,2026-05-29 04:27:51,100,,M-Pesa,,Funds received,ACCOUNT_0317,ENTITY_0355,Incoming,Income
+TXN_00825,2026-05-29 04:25:30,100,,M-Pesa,,Funds received,ACCOUNT_0317,ENTITY_0355,Incoming,Income
+TXN_00824,2026-05-29 04:13:50,100,,M-Pesa,,Funds received,ACCOUNT_0378,ENTITY_0268,Incoming,Income
+TXN_00828,2026-05-29 03:46:51,100,,M-Pesa,,Funds received,ACCOUNT_0317,ENTITY_0355,Incoming,Income
+TXN_00822,2026-05-29 03:25:38,100,,M-Pesa,,Funds received,ACCOUNT_0290,ENTITY_0471,Incoming,Income
+TXN_00838,2026-05-29 01:19:28,100,,M-Pesa,,Funds received,ACCOUNT_0222,ENTITY_0451,Incoming,Income
+TXN_00837,2026-05-29 01:16:07,100,,M-Pesa,,Funds received,ACCOUNT_0222,ENTITY_0451,Incoming,Income
+TXN_00810,2026-05-28 00:56:51,100,,M-Pesa,,Funds received,ACCOUNT_0394,ENTITY_0226,Incoming,Income
+TXN_00809,2026-05-28 00:46:35,100,,M-Pesa,,Funds received,ACCOUNT_0394,ENTITY_0226,Incoming,Income
+TXN_00806,2026-05-27 11:19:53,100,,M-Pesa,,Funds received,ACCOUNT_0036,ENTITY_0085,Incoming,Income
+TXN_00797,2026-05-27 01:14:43,100,,M-Pesa,,Funds received,ACCOUNT_0095,ENTITY_0553,Incoming,Income
+TXN_00784,2026-05-26 19:07:07,100,,M-Pesa,,Funds received,ACCOUNT_0095,ENTITY_0553,Incoming,Income
+TXN_00795,2026-05-26 00:41:47,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00783,2026-05-26 00:41:08,100,,M-Pesa,,Funds received,ACCOUNT_0095,ENTITY_0553,Incoming,Income
+TXN_00794,2026-05-26 00:27:44,100,,M-Pesa,,Funds received,ACCOUNT_0311,ENTITY_0513,Incoming,Income
+TXN_00776,2026-05-25 19:31:04,100,,M-Pesa,,Funds received,ACCOUNT_0031,ENTITY_0119,Incoming,Income
+TXN_00770,2026-05-24 23:42:07,100,,M-Pesa,,Funds received,ACCOUNT_0059,ENTITY_0337,Incoming,Income
+TXN_00769,2026-05-24 23:36:37,100,,M-Pesa,,Funds received,ACCOUNT_0234,ENTITY_0541,Incoming,Income
+TXN_00763,2026-05-24 18:43:03,100,,M-Pesa,,Funds received,ACCOUNT_0196,ENTITY_0347,Incoming,Income
+TXN_00772,2026-05-24 18:32:19,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00771,2026-05-24 18:23:33,100,,M-Pesa,,Funds received,ACCOUNT_0111,ENTITY_0543,Incoming,Income
+TXN_00764,2026-05-24 17:46:45,100,,M-Pesa,,Funds received,ACCOUNT_0004,ENTITY_0196,Incoming,Income
+TXN_00774,2026-05-24 00:58:54,100,,M-Pesa,,Funds received,ACCOUNT_0209,ENTITY_0531,Incoming,Income
+TXN_00775,2026-05-24 00:53:52,100,,M-Pesa,,Funds received,ACCOUNT_0209,ENTITY_0531,Incoming,Income
+TXN_00773,2026-05-24 00:20:06,100,,M-Pesa,,Funds received,ACCOUNT_0097,ENTITY_0498,Incoming,Income
+TXN_00755,2026-05-22 23:51:40,100,,M-Pesa,,Funds received,ACCOUNT_0288,ENTITY_0421,Incoming,Income
+TXN_00754,2026-05-22 15:57:13,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00735,2026-05-21 18:40:02,100,,M-Pesa,,Funds received,ACCOUNT_0061,ENTITY_0060,Incoming,Income
+TXN_00745,2026-05-21 18:39:07,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00744,2026-05-21 18:37:37,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00736,2026-05-21 18:08:36,100,,M-Pesa,,Funds received,ACCOUNT_0031,ENTITY_0119,Incoming,Income
+TXN_00731,2026-05-20 23:25:47,100,,M-Pesa,,Funds received,ACCOUNT_0287,ENTITY_0197,Incoming,Income
+TXN_00703,2026-05-20 23:25:47,100,,M-Pesa,,Funds received,ACCOUNT_0196,ENTITY_0347,Incoming,Income
+TXN_00728,2026-05-20 23:22:57,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00727,2026-05-20 23:10:19,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00726,2026-05-20 22:47:50,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00704,2026-05-20 22:45:10,100,,M-Pesa,,Funds received,ACCOUNT_0196,ENTITY_0347,Incoming,Income
+TXN_00705,2026-05-20 22:28:24,100,,M-Pesa,,Funds received,ACCOUNT_0169,ENTITY_0080,Incoming,Income
+TXN_00722,2026-05-20 01:20:35,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00707,2026-05-20 01:05:25,100,,M-Pesa,,Funds received,ACCOUNT_0201,ENTITY_0036,Incoming,Income
+TXN_00725,2026-05-20 01:04:21,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00729,2026-05-20 00:55:40,100,,M-Pesa,,Funds received,ACCOUNT_0241,ENTITY_0198,Incoming,Income
+TXN_00730,2026-05-20 00:54:30,100,,M-Pesa,,Funds received,ACCOUNT_0241,ENTITY_0198,Incoming,Income
+TXN_00724,2026-05-20 00:31:30,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00723,2026-05-20 00:29:58,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00702,2026-05-19 20:55:31,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00700,2026-05-19 20:50:44,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00694,2026-05-19 20:49:10,100,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00696,2026-05-19 20:47:01,100,,M-Pesa,,Funds received,ACCOUNT_0287,ENTITY_0197,Incoming,Income
+TXN_00697,2026-05-19 20:42:44,100,,M-Pesa,,Funds received,ACCOUNT_0287,ENTITY_0197,Incoming,Income
+TXN_00698,2026-05-19 20:40:55,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00695,2026-05-19 20:30:17,100,,M-Pesa,,Funds received,ACCOUNT_0036,ENTITY_0085,Incoming,Income
+TXN_00701,2026-05-19 20:25:46,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00699,2026-05-19 20:19:06,100,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00599,2026-07-05 21:22:52,100,,M-Pesa,,Funds received,ACCOUNT_0113,ENTITY_0265,Incoming,Income
+TXN_00577,2026-03-05 18:17:25,100,,M-Pesa,,Funds received,ACCOUNT_0050,ENTITY_0259,Incoming,Income
+TXN_00548,2026-04-29 20:58:00,100,,M-Pesa,,Funds received,ACCOUNT_0177,ENTITY_0055,Incoming,Income
+TXN_00470,2026-04-20 08:03:12,100,,M-Pesa,,Funds received,ACCOUNT_0384,ENTITY_0380,Incoming,Income
+TXN_00214,2026-03-22 19:27:48,100,,M-Pesa,,Funds received,ACCOUNT_0172,ENTITY_0490,Incoming,Income
+TXN_00144,2026-12-03 21:12:03,100,,M-Pesa,,Funds received,ACCOUNT_0217,ENTITY_0449,Incoming,Income
+TXN_00142,2026-12-03 19:31:59,100,,M-Pesa,,Funds received,ACCOUNT_0336,ENTITY_0328,Incoming,Income
+TXN_00107,2026-06-03 09:09:27,100,,M-Pesa,,Funds received,ACCOUNT_0325,ENTITY_0500,Incoming,Income
+TXN_00028,2026-02-16 13:18:17,100,,M-Pesa,,Funds received,ACCOUNT_0070,ENTITY_0189,Incoming,Income
+TXN_00011,2026-02-15 21:23:24,100,,M-Pesa,,Funds received,ACCOUNT_0299,ENTITY_0535,Incoming,Income
+TXN_01034,2026-11-06 01:50:06,100,,M-Pesa,,Salary Payment,ACCOUNT_0475,ENTITY_0416,Incoming,Income
+TXN_00949,2026-07-06 00:41:19,100,,M-Pesa,,Transfer,ACCOUNT_0478,ENTITY_0233,Incoming,Income
+TXN_00431,2026-04-14 16:09:01,100,,M-Pesa,,Merchant Customer Payment,ACCOUNT_0518,ENTITY_0481,Incoming,Income
+TXN_00420,2026-04-13 18:57:24,100,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00410,2026-12-04 20:08:37,100,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00389,2026-11-04 21:02:41,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0076,ENTITY_0392,Incoming,Income
+TXN_00358,2026-08-04 13:38:46,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0173,ENTITY_0310,Incoming,Income
+TXN_00360,2026-08-04 13:36:04,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0173,ENTITY_0310,Incoming,Income
+TXN_00359,2026-08-04 13:34:43,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0173,ENTITY_0310,Incoming,Income
+TXN_00357,2026-08-04 13:30:00,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0173,ENTITY_0310,Incoming,Income
+TXN_00356,2026-08-04 13:27:45,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0173,ENTITY_0310,Incoming,Income
+TXN_00313,2026-04-04 18:16:02,100,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0365,ENTITY_0087,Incoming,Income
+TXN_00257,2026-03-28 21:58:41,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0012,ENTITY_0120,Incoming,Income
+TXN_00252,2026-03-27 20:43:32,100,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0012,ENTITY_0120,Incoming,Income
+TXN_00207,2026-03-21 17:57:09,100,,M-Pesa,,Small Business Payment to Customer via API,ACCOUNT_0199,ENTITY_0408,Incoming,Income
+TXN_00166,2026-03-17 21:04:30,100,,M-Pesa,,Small Business Payment to Customer via API,ACCOUNT_0199,ENTITY_0408,Incoming,Income
+TXN_01109,2026-02-07 22:36:27,100,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01107,2026-02-07 22:13:17,100,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01094,2026-06-27 01:27:16,100,,Till,,Merchant Payment,ACCOUNT_0128,ENTITY_0487,Incoming,Income
+TXN_01095,2026-06-27 01:06:54,100,,Till,,Merchant Payment Online,ACCOUNT_0130,ENTITY_0230,Incoming,Income
+TXN_01079,2026-06-25 02:20:06,100,,Till,,Merchant Payment,ACCOUNT_0146,ENTITY_0041,Incoming,Income
+TXN_01074,2026-06-25 00:57:44,100,,Till,,Merchant Payment Online,ACCOUNT_0444,ENTITY_0109,Incoming,Income
+TXN_01078,2026-06-25 00:45:52,100,,Till,,Merchant Payment,ACCOUNT_0146,ENTITY_0041,Incoming,Income
+TXN_01063,2026-06-22 00:18:01,100,,Till,,Merchant Payment,ACCOUNT_0147,ENTITY_0239,Incoming,Income
+TXN_01058,2026-06-21 18:39:42,100,,Till,,Merchant Payment Online,ACCOUNT_0448,ENTITY_0331,Incoming,Income
+TXN_01053,2026-06-21 13:51:34,100,,Till,,Merchant Payment,ACCOUNT_0143,ENTITY_0148,Incoming,Income
+TXN_01057,2026-06-21 02:04:57,100,,Till,,Merchant Payment Online,ACCOUNT_0448,ENTITY_0331,Incoming,Income
+TXN_01052,2026-06-21 01:55:54,100,,Till,,Merchant Payment Online,ACCOUNT_0412,ENTITY_0545,Incoming,Income
+TXN_01059,2026-06-21 01:34:54,100,,Till,,Merchant Payment,ACCOUNT_0137,ENTITY_0185,Incoming,Income
+TXN_01044,2026-11-06 02:12:06,50,,M-Pesa,,Small Business Payment to Customer via API,ACCOUNT_0333,ENTITY_0090,Incoming,Income
+TXN_01033,2026-11-06 01:38:24,50,,M-Pesa,,Salary Payment,ACCOUNT_0475,ENTITY_0415,Incoming,Income
+TXN_01032,2026-11-06 01:23:50,50,,M-Pesa,,Salary Payment,ACCOUNT_0475,ENTITY_0414,Incoming,Income
+TXN_01006,2026-10-06 08:43:26,150,,M-Pesa,,Transfer,ACCOUNT_0478,ENTITY_0233,Incoming,Income
+TXN_00971,2026-08-06 09:59:45,200,,M-Pesa,,Business Payment,ACCOUNT_0464,ENTITY_0154,Incoming,Income
+TXN_00970,2026-08-06 02:01:14,200,,M-Pesa,,Transfer,ACCOUNT_0478,ENTITY_0233,Incoming,Income
+TXN_00951,2026-07-06 09:19:00,140,,M-Pesa,,Transfer,ACCOUNT_0478,ENTITY_0233,Incoming,Income
+TXN_00950,2026-07-06 03:20:37,400,,M-Pesa,,Receive International Transfer,ACCOUNT_0159,ENTITY_0517,Incoming,Income
+TXN_00928,2026-06-06 00:33:42,300,,M-Pesa,,Salary Payment,ACCOUNT_0475,ENTITY_0413,Incoming,Income
+TXN_00877,2026-02-06 23:39:02,250,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0294,Incoming,Income
+TXN_00874,2026-02-06 00:50:32,700,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0293,Incoming,Income
+TXN_00867,2026-01-06 00:53:55,400,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0295,Incoming,Income
+TXN_00799,2026-05-27 00:44:58,550,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0290,Incoming,Income
+TXN_00800,2026-05-27 00:34:27,550,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0291,Incoming,Income
+TXN_00756,2026-05-23 00:04:09,250,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0344,ENTITY_0361,Incoming,Income
+TXN_00749,2026-05-22 13:27:24,7690,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00742,2026-05-21 18:54:18,980,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00737,2026-05-21 11:00:40,139,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0292,Incoming,Income
+TXN_00717,2026-05-20 16:39:05,300,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00713,2026-05-20 14:18:40,7000,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00709,2026-05-20 10:31:58,150,,M-Pesa,,Business Payment,ACCOUNT_0464,ENTITY_0152,Incoming,Income
+TXN_00676,2026-05-17 01:31:28,900,,M-Pesa,,Transfer,ACCOUNT_0478,ENTITY_0233,Incoming,Income
+TXN_00673,2026-05-16 00:45:47,150,,M-Pesa,,Business Payment,ACCOUNT_0477,ENTITY_0133,Incoming,Income
+TXN_00636,2026-11-05 00:59:26,850,,M-Pesa,,Business Payment,ACCOUNT_0464,ENTITY_0153,Incoming,Income
+TXN_00630,2026-09-05 23:45:52,5250,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0300,Incoming,Income
+TXN_00611,2026-08-05 00:55:26,500,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00609,2026-07-05 21:27:27,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0177,ENTITY_0055,Incoming,Income
+TXN_00601,2026-07-05 00:56:29,1000,,M-Pesa,,Transfer,ACCOUNT_0478,ENTITY_0233,Incoming,Income
+TXN_00551,2026-04-30 16:18:32,550,,M-Pesa,,Merchant Customer Payment,ACCOUNT_0484,ENTITY_0538,Incoming,Income
+TXN_00547,2026-04-29 21:16:34,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0034,ENTITY_0062,Incoming,Income
+TXN_00545,2026-04-29 19:19:08,250,,M-Pesa,,Business Payment,ACCOUNT_0157,ENTITY_0511,Incoming,Income
+TXN_00528,2026-04-27 11:08:39,24400,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0296,Incoming,Income
+TXN_00526,2026-04-27 10:30:18,10500,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00514,2026-04-25 19:08:42,600,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0028,ENTITY_0096,Incoming,Income
+TXN_00513,2026-04-24 23:04:08,400,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00502,2026-04-23 16:57:18,200,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0076,ENTITY_0392,Incoming,Income
+TXN_00497,2026-04-22 18:09:06,250,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00495,2026-04-22 16:23:32,300,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00474,2026-04-20 12:49:18,1000,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00454,2026-04-18 20:02:24,300,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0308,ENTITY_0493,Incoming,Income
+TXN_00465,2026-04-18 19:24:46,550,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0262,ENTITY_0006,Incoming,Income
+TXN_00455,2026-04-18 19:23:35,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0300,ENTITY_0006,Incoming,Income
+TXN_00463,2026-04-18 18:42:24,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0078,ENTITY_0149,Incoming,Income
+TXN_00457,2026-04-18 10:39:52,700,,M-Pesa,,Merchant Customer Payment,ACCOUNT_0484,ENTITY_0538,Incoming,Income
+TXN_00456,2026-04-18 00:13:04,150,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00448,2026-04-17 23:58:45,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0282,ENTITY_0409,Incoming,Income
+TXN_00451,2026-04-17 20:54:03,1530,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00445,2026-04-17 20:30:14,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0023,ENTITY_0038,Incoming,Income
+TXN_00449,2026-04-17 14:13:07,350,,M-Pesa,,Merchant Customer Payment,ACCOUNT_0484,ENTITY_0538,Incoming,Income
+TXN_00442,2026-04-16 16:15:19,200,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00440,2026-04-15 19:06:05,600,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0030,ENTITY_0084,Incoming,Income
+TXN_00434,2026-04-14 20:03:30,1500,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00423,2026-04-13 23:45:56,550,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00426,2026-04-13 21:03:31,450,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0310,ENTITY_0003,Incoming,Income
+TXN_00428,2026-04-13 18:37:13,900,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0039,ENTITY_0007,Incoming,Income
+TXN_00411,2026-12-04 21:09:23,300,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00406,2026-12-04 20:14:15,500,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0282,ENTITY_0409,Incoming,Income
+TXN_00407,2026-12-04 01:18:10,400,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00393,2026-11-04 21:16:52,350,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0296,ENTITY_0284,Incoming,Income
+TXN_00401,2026-11-04 18:15:37,1000,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00379,2026-09-04 01:13:08,500,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00378,2026-09-04 00:35:20,10450,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0297,Incoming,Income
+TXN_00377,2026-08-04 21:27:33,500,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0106,ENTITY_0319,Incoming,Income
+TXN_00376,2026-08-04 19:37:25,480,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0275,ENTITY_0312,Incoming,Income
+TXN_00364,2026-08-04 19:18:21,250,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0396,ENTITY_0349,Incoming,Income
+TXN_00362,2026-08-04 18:07:21,250,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0365,ENTITY_0087,Incoming,Income
+TXN_00349,2026-07-04 22:31:49,1240,,M-Pesa,,Offnet B2C Transfer,ACCOUNT_0167,ENTITY_0357,Incoming,Income
+TXN_00355,2026-07-04 20:00:46,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0221,ENTITY_0447,Incoming,Income
+TXN_00354,2026-07-04 18:23:37,500,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0367,ENTITY_0530,Incoming,Income
+TXN_00337,2026-06-04 23:21:32,3200,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0298,Incoming,Income
+TXN_00330,2026-06-04 12:41:05,8000,,M-Pesa,,Small Business Withdrawal,ACCOUNT_0167,ENTITY_0357,Incoming,Internal transfer
+TXN_00339,2026-06-04 07:10:05,300,,M-Pesa,,Send Money Reversal via API,ACCOUNT_0288,ENTITY_0474,Incoming,Income
+TXN_00326,2026-05-04 13:46:10,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0118,ENTITY_0556,Incoming,Income
+TXN_00325,2026-05-04 12:58:24,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0211,ENTITY_0264,Incoming,Income
+TXN_00319,2026-05-04 10:37:59,140,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0053,ENTITY_0288,Incoming,Income
+TXN_00318,2026-05-04 10:29:23,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0053,ENTITY_0288,Incoming,Income
+TXN_00314,2026-04-04 19:19:05,400,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0101,ENTITY_0496,Incoming,Income
+TXN_00316,2026-04-04 16:33:20,1100,,M-Pesa,,Salary Payment,ACCOUNT_0475,ENTITY_0412,Incoming,Income
+TXN_00307,2026-03-04 21:58:23,500,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0088,ENTITY_0049,Incoming,Income
+TXN_00312,2026-03-04 20:15:14,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0037,ENTITY_0518,Incoming,Income
+TXN_00305,2026-02-04 22:14:00,300,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0351,ENTITY_0348,Incoming,Income
+TXN_00300,2026-01-04 17:57:36,150,,M-Pesa,,Salary Payment,ACCOUNT_0475,ENTITY_0411,Incoming,Income
+TXN_00295,2026-03-31 21:33:20,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0267,ENTITY_0228,Incoming,Income
+TXN_00282,2026-03-31 20:20:39,200,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0164,ENTITY_0506,Incoming,Income
+TXN_00291,2026-03-31 19:34:10,450,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0322,ENTITY_0457,Incoming,Income
+TXN_00293,2026-03-31 19:12:47,550,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0100,ENTITY_0126,Incoming,Income
+TXN_00292,2026-03-31 18:41:32,1350,,M-Pesa,,Customer Send Money to Micro SME Business received,ACCOUNT_0100,ENTITY_0126,Incoming,Income
+TXN_00285,2026-03-31 13:22:56,1400,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00280,2026-03-30 20:20:20,300,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00277,2026-03-30 09:31:48,350,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00273,2026-03-29 22:54:13,300,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00269,2026-03-29 19:09:42,400,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00267,2026-03-29 17:03:39,50,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00275,2026-03-29 15:18:17,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0007,ENTITY_0499,Incoming,Income
+TXN_00256,2026-03-28 21:59:22,50,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0012,ENTITY_0120,Incoming,Income
+TXN_00254,2026-03-28 19:39:37,500,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0096,ENTITY_0064,Incoming,Income
+TXN_00247,2026-03-27 21:23:49,400,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0164,ENTITY_0506,Incoming,Income
+TXN_00251,2026-03-27 20:14:23,250,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0207,ENTITY_0077,Incoming,Income
+TXN_00246,2026-03-27 19:26:37,50,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0164,ENTITY_0506,Incoming,Income
+TXN_00250,2026-03-27 19:19:29,250,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0044,ENTITY_0039,Incoming,Income
+TXN_00249,2026-03-27 17:45:25,350,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0166,ENTITY_0286,Incoming,Income
+TXN_00244,2026-03-26 16:41:28,300,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00238,2026-03-25 21:08:08,400,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0268,ENTITY_0305,Incoming,Income
+TXN_00237,2026-03-25 18:49:54,250,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0044,ENTITY_0039,Incoming,Income
+TXN_00230,2026-03-25 12:38:59,900,,M-Pesa,,Business Payment,ACCOUNT_0474,ENTITY_0299,Incoming,Income
+TXN_00229,2026-03-24 19:04:40,150,,M-Pesa,,Customer Payment to Small Business,ACCOUNT_0120,ENTITY_0066,Incoming,Income
+TXN_00167,2026-03-17 05:30:44,1000,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_00119,2026-09-03 17:27:45,200,,M-Pesa,,Merchant Customer Payment,ACCOUNT_0489,ENTITY_0202,Incoming,Income
+TXN_00111,2026-07-03 13:30:47,700,,M-Pesa,,Offnet B2C Transfer,ACCOUNT_0167,ENTITY_0357,Incoming,Income
+TXN_00106,2026-06-03 23:04:41,1600,,M-Pesa,,Business Payment,ACCOUNT_0158,ENTITY_0100,Incoming,Income
+TXN_00051,2026-02-20 16:46:55,350,,M-Pesa,,Business Payment,ACCOUNT_0158,ENTITY_0099,Incoming,Income
+TXN_00038,2026-02-18 20:17:02,1100,,M-Pesa,,Business Payment,ACCOUNT_0158,ENTITY_0098,Incoming,Income
+TXN_00035,2026-02-17 22:43:06,10000,,M-Pesa,,M-Shwari Withdraw,,,Incoming,Internal transfer
+TXN_01369,2026-06-10 12:13:11,550,,Till,,Merchant Payment Online,ACCOUNT_0131,ENTITY_0445,Incoming,Income
+TXN_01365,2026-05-10 14:54:56,250,,Till,,Merchant Payment Online,ACCOUNT_0414,ENTITY_0395,Incoming,Income
+TXN_01364,2026-04-10 21:02:10,550,,Till,,Merchant Payment Online,ACCOUNT_0414,ENTITY_0395,Incoming,Income
+TXN_01360,2026-02-10 21:20:47,550,,Till,,Merchant Payment Online,ACCOUNT_0448,ENTITY_0331,Incoming,Income
+TXN_01346,2026-09-18 17:33:34,140,,Till,,Merchant Payment Online,ACCOUNT_0411,ENTITY_0092,Incoming,Income
+TXN_01336,2026-10-09 18:44:08,1350,,Till,,Merchant Payment Online,ACCOUNT_0152,ENTITY_0194,Incoming,Income
+TXN_01335,2026-10-09 15:06:18,700,,Till,,Merchant Payment Online,ACCOUNT_0417,ENTITY_0044,Incoming,Income
+TXN_01315,2026-02-09 20:21:59,300,,Till,,Merchant Payment Online,ACCOUNT_0416,ENTITY_0277,Incoming,Income
+TXN_01303,2026-08-30 20:53:06,150,,Till,,Small Business Pay Merchant,ACCOUNT_0139,ENTITY_0137,Incoming,Income
+TXN_01290,2026-08-27 19:57:01,350,,Till,,Merchant Payment Online,ACCOUNT_0429,ENTITY_0483,Incoming,Income
+TXN_01277,2026-08-21 19:58:56,300,,Till,,Merchant Payment Online,ACCOUNT_0155,ENTITY_0256,Incoming,Income
+TXN_01272,2026-08-20 16:57:55,350,,Till,,Merchant Payment Online,ACCOUNT_0411,ENTITY_0092,Incoming,Income
+TXN_01253,2026-08-15 23:45:35,350,,Till,,Merchant Payment Online,ACCOUNT_0183,ENTITY_0326,Incoming,Income
+TXN_01217,2026-03-08 20:04:39,150,,Till,,Business Buy Goods,ACCOUNT_0467,ENTITY_0101,Incoming,Income
+TXN_01210,2026-01-08 20:54:58,600,,Till,,Merchant Payment Online,ACCOUNT_0409,ENTITY_0227,Incoming,Income
+TXN_01199,2026-07-28 19:48:35,150,,Till,,Business Buy Goods,ACCOUNT_0407,ENTITY_0368,Incoming,Income
+TXN_01200,2026-07-28 19:41:35,350,,Till,,Business Buy Goods,ACCOUNT_0407,ENTITY_0368,Incoming,Income
+TXN_01177,2026-07-22 15:46:44,50,,Till,,Merchant Payment Online,ACCOUNT_0141,ENTITY_0222,Incoming,Income
+TXN_01176,2026-07-22 15:31:08,450,,Till,,Merchant Payment Online,ACCOUNT_0141,ENTITY_0222,Incoming,Income
+TXN_01171,2026-07-20 21:45:14,350,,Till,,Merchant Payment Online,ACCOUNT_0148,ENTITY_0180,Incoming,Income
+TXN_01163,2026-07-17 00:40:28,350,,Till,,Merchant Payment Online,ACCOUNT_0435,ENTITY_0147,Incoming,Income
+TXN_01145,2026-07-15 12:21:39,140,,Till,,Merchant Payment Online,ACCOUNT_0125,ENTITY_0333,Incoming,Income
+TXN_01143,2026-07-14 17:18:26,50,,Till,,Merchant Payment Online,ACCOUNT_0451,ENTITY_0076,Incoming,Income
+TXN_01142,2026-07-14 00:20:37,600,,Till,,Merchant Payment Online,ACCOUNT_0451,ENTITY_0076,Incoming,Income
+TXN_01132,2026-11-07 13:09:40,550,,Till,,Merchant Payment Online,ACCOUNT_0125,ENTITY_0333,Incoming,Income
+TXN_01130,2026-11-07 12:32:57,150,,Till,,Merchant Payment Online,ACCOUNT_0182,ENTITY_0360,Incoming,Income
+TXN_01127,2026-10-07 00:09:28,700,,Till,,Merchant Payment Online,ACCOUNT_0140,ENTITY_0209,Incoming,Income
+TXN_01126,2026-09-07 12:23:33,1350,,Till,,FSI Merchant Interoperability 944322 - Airtel Mobile -Lipa Na M-PESA Interops via API REF [REDACTED],,,Incoming,Income
+TXN_01116,2026-05-07 22:26:10,1300,,Till,,Merchant Payment Online,ACCOUNT_0420,ENTITY_0279,Incoming,Income
+TXN_01112,2026-04-07 19:49:25,550,,Till,,Merchant Payment Online,ACCOUNT_0414,ENTITY_0395,Incoming,Income
+TXN_01110,2026-02-07 22:25:12,550,,Till,,Merchant Payment Online,ACCOUNT_0130,ENTITY_0230,Incoming,Income
+TXN_01089,2026-06-27 07:22:25,400,,Till,,Merchant Payment Online,ACCOUNT_0420,ENTITY_0279,Incoming,Income
+TXN_01090,2026-06-27 00:15:44,400,,Till,,Merchant Payment Online,ACCOUNT_0444,ENTITY_0109,Incoming,Income
+TXN_01076,2026-06-25 04:26:55,550,,Till,,Merchant Payment Online,ACCOUNT_0153,ENTITY_0458,Incoming,Income
+TXN_01073,2026-06-25 01:11:41,150,,Till,,Merchant Payment Online,ACCOUNT_0445,ENTITY_0143,Incoming,Income
+TXN_01083,2026-06-25 00:36:47,150,,Till,,Merchant Payment Online,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01068,2026-06-24 01:12:40,450,,Till,,Merchant Payment Online,ACCOUNT_0420,ENTITY_0279,Incoming,Income
+TXN_01065,2026-06-24 00:28:38,150,,Till,,Merchant Payment Online,ACCOUNT_0141,ENTITY_0222,Incoming,Income
+TXN_01066,2026-06-24 00:00:42,150,,Till,,Merchant Payment Online,ACCOUNT_0141,ENTITY_0222,Incoming,Income
+TXN_01062,2026-06-22 01:02:53,300,,Till,,Merchant Payment Online,ACCOUNT_0439,ENTITY_0173,Incoming,Income
+TXN_01055,2026-06-21 03:10:50,150,,Till,,Merchant Payment Online,ACCOUNT_0420,ENTITY_0279,Incoming,Income
+TXN_01056,2026-06-21 02:43:37,350,,Till,,Merchant Payment Online,ACCOUNT_0448,ENTITY_0331,Incoming,Income
+TXN_01358,2026-01-10 19:49:58,250,,Till,,Merchant Payment,ACCOUNT_0428,ENTITY_0352,Incoming,Income
+TXN_01355,2026-09-25 18:58:33,250,,Till,,Merchant Payment,ACCOUNT_0129,ENTITY_0093,Incoming,Income
+TXN_01354,2026-09-23 01:25:51,350,,Till,,Merchant Payment,ACCOUNT_0406,ENTITY_0522,Incoming,Income
+TXN_01350,2026-09-21 16:34:35,150,,Till,,Merchant Payment,ACCOUNT_0458,ENTITY_0216,Incoming,Income
+TXN_01349,2026-09-21 12:07:46,150,,Till,,Merchant Payment,ACCOUNT_0458,ENTITY_0216,Incoming,Income
+TXN_01331,2026-10-09 21:11:51,350,,Till,,Merchant Payment,ACCOUNT_0424,ENTITY_0186,Incoming,Income
+TXN_01330,2026-09-09 12:54:29,900,,Till,,Merchant Payment,ACCOUNT_0403,ENTITY_0188,Incoming,Income
+TXN_01319,2026-05-09 21:55:29,350,,Till,,Merchant Payment,ACCOUNT_0180,ENTITY_0390,Incoming,Income
+TXN_01318,2026-05-09 20:25:17,350,,Till,,Merchant Payment,ACCOUNT_0422,ENTITY_0070,Incoming,Income
+TXN_01317,2026-05-09 20:09:38,$350.00,,Till,,Merchant Payment,ACCOUNT_0014,ENTITY_0016,Incoming,Income
+TXN_01310,2026-08-31 20:56:09,500,,Till,,Merchant Payment,ACCOUNT_0432,ENTITY_0254,Incoming,Income
+TXN_01309,2026-08-30 19:26:25,350,,Till,,Merchant Payment,ACCOUNT_0145,ENTITY_0072,Incoming,Income
+TXN_01302,2026-08-30 16:09:03,300,,Till,,Merchant Payment,ACCOUNT_0018,ENTITY_0111,Incoming,Income
+TXN_01300,2026-08-29 20:55:27,450,,Till,,Merchant Payment,ACCOUNT_0184,ENTITY_0377,Incoming,Income
+TXN_01301,2026-08-29 20:46:02,300,,Till,,Merchant Payment,ACCOUNT_0184,ENTITY_0377,Incoming,Income
+TXN_01297,2026-08-29 20:11:54,300,,Till,,Merchant Payment,ACCOUNT_0149,ENTITY_0214,Incoming,Income
+TXN_01296,2026-08-29 20:03:30,150,,Till,,Merchant Payment,ACCOUNT_0149,ENTITY_0214,Incoming,Income
+TXN_01291,2026-08-27 21:43:21,200,,Till,,Merchant Payment,ACCOUNT_0139,ENTITY_0137,Incoming,Income
+TXN_01295,2026-08-27 20:35:09,250,,Till,,Merchant Payment,ACCOUNT_0418,ENTITY_0544,Incoming,Income
+TXN_01294,2026-08-27 19:59:35,350,,Till,,Merchant Payment,ACCOUNT_0436,ENTITY_0381,Incoming,Income
+TXN_01287,2026-08-25 20:28:25,250,,Till,,Merchant Payment,ACCOUNT_0145,ENTITY_0072,Incoming,Income
+TXN_01286,2026-08-25 20:26:55,200,,Till,,Merchant Payment,ACCOUNT_0149,ENTITY_0214,Incoming,Income
+TXN_01288,2026-08-25 19:07:06,300,,Till,,Merchant Payment,ACCOUNT_0461,ENTITY_0141,Incoming,Income
+TXN_01282,2026-08-22 20:04:26,150,,Till,,Merchant Payment,ACCOUNT_0447,ENTITY_0215,Incoming,Income
+TXN_01278,2026-08-22 19:12:00,550,,Till,,Merchant Payment,ACCOUNT_0422,ENTITY_0070,Incoming,Income
+TXN_01273,2026-08-21 19:23:13,300,,Till,,Merchant Payment,ACCOUNT_0433,ENTITY_0520,Incoming,Income
+TXN_01276,2026-08-21 19:08:55,150,,Till,,Merchant Payment,ACCOUNT_0450,ENTITY_0560,Incoming,Income
+TXN_01266,2026-08-20 20:53:38,300,,Till,,Merchant Payment,ACCOUNT_0459,ENTITY_0436,Incoming,Income
+TXN_01267,2026-08-20 20:36:29,550,,Till,,Merchant Payment,ACCOUNT_0410,ENTITY_0183,Incoming,Income
+TXN_01265,2026-08-20 18:51:59,550,,Till,,Merchant Payment,ACCOUNT_0452,ENTITY_0328,Incoming,Income
+TXN_01271,2026-08-20 18:48:49,550,,Till,,Merchant Payment,ACCOUNT_0144,ENTITY_0491,Incoming,Income
+TXN_01260,2026-08-18 21:25:02,500,,Till,,Merchant Payment,ACCOUNT_0431,ENTITY_0375,Incoming,Income
+TXN_01264,2026-08-18 19:39:17,550,,Till,,Merchant Payment,ACCOUNT_0404,ENTITY_0418,Incoming,Income
+TXN_01256,2026-08-16 17:32:20,350,,Till,,Merchant Payment,ACCOUNT_0016,ENTITY_0363,Incoming,Income
+TXN_01254,2026-08-15 19:57:29,400,,Till,,Merchant Payment,ACCOUNT_0443,ENTITY_0051,Incoming,Income
+TXN_01249,2026-08-15 19:57:12,400,,Till,,Merchant Payment,ACCOUNT_0191,ENTITY_0035,Incoming,Income
+TXN_01255,2026-08-15 18:35:29,150,,Till,,Merchant Payment,ACCOUNT_0136,ENTITY_0242,Incoming,Income
+TXN_01248,2026-08-15 17:17:00,300,,Till,,Merchant Payment,ACCOUNT_0185,ENTITY_0519,Incoming,Income
+TXN_01245,2026-08-14 19:45:30,200,,Till,,Merchant Payment,ACCOUNT_0178,ENTITY_0181,Incoming,Income
+TXN_01244,2026-08-14 12:47:57,2000,,Till,,Merchant Payment,ACCOUNT_0452,ENTITY_0328,Incoming,Income
+TXN_01243,2026-08-13 18:52:47,550,,Till,,Merchant Payment,ACCOUNT_0456,ENTITY_0112,Incoming,Income
+TXN_01236,2026-11-08 21:30:04,300,,Till,,Merchant Payment,ACCOUNT_0190,ENTITY_0399,Incoming,Income
+TXN_01242,2026-11-08 20:18:01,600,,Till,,Merchant Payment,ACCOUNT_0127,ENTITY_0220,Incoming,Income
+TXN_01237,2026-11-08 18:48:29,500,,Till,,Merchant Payment,ACCOUNT_0457,ENTITY_0309,Incoming,Income
+TXN_01231,2026-08-08 23:15:20,150,,Till,,Merchant Payment,ACCOUNT_0421,ENTITY_0507,Incoming,Income
+TXN_01225,2026-08-08 20:11:18,300,,Till,,Merchant Payment,ACCOUNT_0431,ENTITY_0375,Incoming,Income
+TXN_01233,2026-08-08 18:15:41,300,,Till,,Merchant Payment,ACCOUNT_0442,ENTITY_0053,Incoming,Income
+TXN_01232,2026-08-08 17:52:19,300,,Till,,Merchant Payment,ACCOUNT_0442,ENTITY_0053,Incoming,Income
+TXN_01234,2026-08-08 17:49:48,2003,,Till,,Merchant Payment,ACCOUNT_0442,ENTITY_0053,Incoming,Income
+TXN_01230,2026-08-08 15:45:17,150,,Till,,Merchant Payment,ACCOUNT_0421,ENTITY_0507,Incoming,Income
+TXN_01224,2026-07-08 18:44:27,300,,Till,,Merchant Payment,ACCOUNT_0426,ENTITY_0031,Incoming,Income
+TXN_01218,2026-04-08 19:57:08,500,,Till,,Merchant Payment,ACCOUNT_0423,ENTITY_0224,Incoming,Income
+TXN_01213,2026-03-08 22:00:40,250,,Till,,Merchant Payment,ACCOUNT_0462,ENTITY_0406,Incoming,Income
+TXN_01207,2026-01-08 20:38:15,50,,Till,,Merchant Payment,ACCOUNT_0462,ENTITY_0406,Incoming,Income
+TXN_01208,2026-01-08 20:24:42,350,,Till,,Merchant Payment,ACCOUNT_0151,ENTITY_0317,Incoming,Income
+TXN_01206,2026-01-08 19:28:57,350,,Till,,Merchant Payment,ACCOUNT_0462,ENTITY_0406,Incoming,Income
+TXN_01204,2026-07-30 07:10:40,350,,Till,,Merchant Payment,ACCOUNT_0413,ENTITY_0508,Incoming,Income
+TXN_01201,2026-07-29 16:39:53,250,,Till,,Merchant Payment,ACCOUNT_0126,ENTITY_0192,Incoming,Income
+TXN_01198,2026-07-28 19:22:40,550,,Till,,Merchant Payment,ACCOUNT_0434,ENTITY_0351,Incoming,Income
+TXN_01191,2026-07-27 17:45:04,1000,,Till,,Merchant Payment,ACCOUNT_0455,ENTITY_0343,Incoming,Income
+TXN_01188,2026-07-26 20:18:11,600,,Till,,Merchant Payment,ACCOUNT_0441,ENTITY_0113,Incoming,Income
+TXN_01184,2026-07-24 18:40:17,300,,Till,,Merchant Payment,ACCOUNT_0178,ENTITY_0181,Incoming,Income
+TXN_01181,2026-07-23 14:46:17,250,,Till,,Merchant Payment,ACCOUNT_0143,ENTITY_0148,Incoming,Income
+TXN_01180,2026-07-22 16:44:49,350,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01179,2026-07-22 16:43:34,350,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01178,2026-07-22 11:07:23,1050,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01170,2026-07-19 21:10:05,1650,,Till,,Merchant Payment,ACCOUNT_0403,ENTITY_0188,Incoming,Income
+TXN_01166,2026-07-18 21:18:06,350,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01159,2026-07-17 00:48:05,750,,Till,,Merchant Payment,ACCOUNT_0134,ENTITY_0060,Incoming,Income
+TXN_01158,2026-07-16 13:04:24,10000,,Till,,Merchant Payment,ACCOUNT_0437,ENTITY_0529,Incoming,Capital / Investment
+TXN_01147,2026-07-15 23:57:12,200,,Till,,Merchant Payment,ACCOUNT_0129,ENTITY_0093,Incoming,Income
+TXN_01146,2026-07-15 21:45:17,650,,Till,,Merchant Payment,ACCOUNT_0452,ENTITY_0328,Incoming,Income
+TXN_01152,2026-07-15 20:15:58,140,,Till,,Merchant Payment,ACCOUNT_0132,ENTITY_0025,Incoming,Income
+TXN_01153,2026-07-15 14:02:01,650,,Till,,Merchant Payment,ACCOUNT_0126,ENTITY_0192,Incoming,Income
+TXN_01141,2026-07-13 23:24:09,350,,Till,,Merchant Payment,ACCOUNT_0449,ENTITY_0134,Incoming,Income
+TXN_01136,2026-11-07 15:43:45,650,,Till,,Merchant Payment,ACCOUNT_0126,ENTITY_0192,Incoming,Income
+TXN_01133,2026-11-07 13:45:56,150,,Till,,Merchant Payment,ACCOUNT_0179,ENTITY_0346,Incoming,Income
+TXN_01135,2026-11-07 12:53:27,550,,Till,,Merchant Payment,ACCOUNT_0453,ENTITY_0501,Incoming,Income
+TXN_01131,2026-11-07 08:33:19,600,,Till,,Merchant Payment,ACCOUNT_0135,ENTITY_0325,Incoming,Income
+TXN_01129,2026-10-07 00:55:09,1300,,Till,,Merchant Payment,ACCOUNT_0126,ENTITY_0192,Incoming,Income
+TXN_01128,2026-10-07 00:01:31,700,,Till,,Merchant Payment,ACCOUNT_0129,ENTITY_0093,Incoming,Income
+TXN_01125,2026-09-07 22:54:00,650,,Till,,Merchant Payment,ACCOUNT_0132,ENTITY_0025,Incoming,Income
+TXN_01123,2026-09-07 10:16:04,300,,Till,,Merchant Payment,ACCOUNT_0129,ENTITY_0093,Incoming,Income
+TXN_01121,2026-07-07 00:32:21,200,,Till,,Merchant Payment,ACCOUNT_0419,ENTITY_0355,Incoming,Income
+TXN_01120,2026-06-07 00:33:42,600,,Till,,Merchant Payment,ACCOUNT_0129,ENTITY_0093,Incoming,Income
+TXN_01119,2026-05-07 15:56:41,550,,Till,,Merchant Payment,ACCOUNT_0150,ENTITY_0073,Incoming,Income
+TXN_01117,2026-05-07 01:08:40,1100,,Till,,Merchant Payment,ACCOUNT_0129,ENTITY_0093,Incoming,Income
+TXN_01115,2026-04-07 18:58:03,300,,Till,,Merchant Payment,ACCOUNT_0146,ENTITY_0041,Incoming,Income
+TXN_01113,2026-04-07 15:48:12,550,,Till,,Merchant Payment,ACCOUNT_0135,ENTITY_0325,Incoming,Income
+TXN_01108,2026-02-07 21:57:29,150,,Till,,Merchant Payment,ACCOUNT_0405,ENTITY_0554,Incoming,Income
+TXN_01105,2026-02-07 21:18:14,150,,Till,,Merchant Payment,ACCOUNT_0440,ENTITY_0405,Incoming,Income
+TXN_01103,2026-02-07 13:29:29,140,,Till,,Merchant Payment,ACCOUNT_0142,ENTITY_0327,Incoming,Income
+TXN_01102,2026-02-07 02:16:28,300,,Till,,Merchant Payment,ACCOUNT_0153,ENTITY_0458,Incoming,Income
+TXN_01104,2026-02-07 01:48:20,150,,Till,,Merchant Payment,ACCOUNT_0154,ENTITY_0379,Incoming,Income
+TXN_01106,2026-02-07 00:46:26,300,,Till,,Merchant Payment,ACCOUNT_0017,ENTITY_0069,Incoming,Income
+TXN_01101,2026-01-07 13:57:09,400,,Till,,Merchant Payment,ACCOUNT_0454,ENTITY_0094,Incoming,Income
+TXN_01100,2026-01-07 01:09:57,150,,Till,,Merchant Payment,ACCOUNT_0154,ENTITY_0379,Incoming,Income
+TXN_01099,2026-01-07 00:35:32,200,,Till,,Merchant Payment,ACCOUNT_0142,ENTITY_0327,Incoming,Income
+TXN_01098,2026-06-30 14:06:47,550,,Till,,Merchant Payment,ACCOUNT_0187,ENTITY_0370,Incoming,Income
+TXN_01093,2026-06-27 12:16:59,300,,Till,,Merchant Payment,ACCOUNT_0454,ENTITY_0094,Incoming,Income
+TXN_01091,2026-06-27 00:40:00,550,,Till,,Merchant Payment,ACCOUNT_0189,ENTITY_0023,Incoming,Income
+TXN_01088,2026-06-26 00:33:46,640,,Till,,Merchant Payment,ACCOUNT_0146,ENTITY_0041,Incoming,Income
+TXN_01084,2026-06-25 23:44:28,140,,Till,,Merchant Payment,ACCOUNT_0446,ENTITY_0138,Incoming,Income
+TXN_01082,2026-06-25 04:17:41,700,,Till,,Merchant Payment,ACCOUNT_0017,ENTITY_0069,Incoming,Income
+TXN_01075,2026-06-25 04:16:33,400,,Till,,Merchant Payment,ACCOUNT_0133,ENTITY_0170,Incoming,Income
+TXN_01077,2026-06-25 02:28:29,50,,Till,,Merchant Payment,ACCOUNT_0454,ENTITY_0094,Incoming,Income
+TXN_01081,2026-06-25 02:04:15,300,,Till,,Merchant Payment,ACCOUNT_0017,ENTITY_0069,Incoming,Income
+TXN_01085,2026-06-25 02:02:51,200,,Till,,Merchant Payment,ACCOUNT_0427,ENTITY_0400,Incoming,Income
+TXN_01080,2026-06-25 01:40:56,200,,Till,,Merchant Payment,ACCOUNT_0430,ENTITY_0174,Incoming,Income
+TXN_01067,2026-06-24 15:53:30,150,,Till,,Merchant Payment,ACCOUNT_0138,ENTITY_0119,Incoming,Income
+TXN_01071,2026-06-24 00:13:42,150,,Till,,Merchant Payment,ACCOUNT_0188,ENTITY_0482,Incoming,Income
+TXN_01072,2026-06-24 00:05:39,150,,Till,,Merchant Payment,ACCOUNT_0460,ENTITY_0042,Incoming,Income
+TXN_01064,2026-06-23 23:55:11,200,,Till,,Merchant Payment,ACCOUNT_0015,ENTITY_0311,Incoming,Income
+TXN_01060,2026-06-22 00:38:39,550,,Till,,Merchant Payment,ACCOUNT_0143,ENTITY_0148,Incoming,Income
+TXN_01054,2026-06-21 18:29:30,550,,Till,,Merchant Payment,ACCOUNT_0138,ENTITY_0119,Incoming,Income
+TXN_01051,2026-06-20 12:18:24,5,,Till,,Merchant Payment,ACCOUNT_0425,ENTITY_0450,Incoming,Income
+TXN_01042,2026-11-06 15:33:40,150,,M-Pesa,,Funds received,ACCOUNT_0295,ENTITY_0033,Incoming,Income
+TXN_01047,2026-11-06 15:10:42,150,,M-Pesa,,Funds received,ACCOUNT_0084,ENTITY_0213,Incoming,Income
+TXN_01040,2026-11-06 14:36:12,50,,M-Pesa,,Funds received,ACCOUNT_0357,ENTITY_0213,Incoming,Income
+TXN_01029,2026-11-06 14:12:22,200,,M-Pesa,,Funds received,ACCOUNT_0033,ENTITY_0359,Incoming,Income
+TXN_01027,2026-11-06 14:07:20,500,,M-Pesa,,Funds received,ACCOUNT_0389,ENTITY_0283,Incoming,Income
+TXN_01037,2026-11-06 08:46:33,450,,M-Pesa,,Funds received,ACCOUNT_0058,ENTITY_0229,Incoming,Income
+TXN_01045,2026-11-06 04:34:55,200,,M-Pesa,,Funds received,ACCOUNT_0366,ENTITY_0391,Incoming,Income
+TXN_01041,2026-11-06 04:17:54,150,,M-Pesa,,Funds received,ACCOUNT_0086,ENTITY_0235,Incoming,Income
+TXN_01025,2026-11-06 02:18:34,200,,M-Pesa,,Funds received,ACCOUNT_0342,ENTITY_0545,Incoming,Income
+TXN_01030,2026-11-06 01:56:07,150,,M-Pesa,,Funds received,ACCOUNT_0304,ENTITY_0063,Incoming,Income
+TXN_01048,2026-11-06 01:37:34,50,,M-Pesa,,Funds received,ACCOUNT_0288,ENTITY_0421,Incoming,Income
+TXN_01036,2026-11-06 01:36:24,200,,M-Pesa,,Funds received,ACCOUNT_0110,ENTITY_0241,Incoming,Income
+TXN_01039,2026-11-06 00:38:47,50,,M-Pesa,,Funds received,ACCOUNT_0116,ENTITY_0253,Incoming,Income
+TXN_01000,2026-10-06 17:52:00,50,,M-Pesa,,Funds received,ACCOUNT_0103,ENTITY_0148,Incoming,Income
+TXN_01002,2026-10-06 16:10:51,200,,M-Pesa,,Funds received,ACCOUNT_0332,ENTITY_0179,Incoming,Income
+TXN_00999,2026-10-06 16:07:26,50,,M-Pesa,,Funds received,ACCOUNT_0227,ENTITY_0076,Incoming,Income
+TXN_01019,2026-10-06 15:39:22,140,,M-Pesa,,Funds received,ACCOUNT_0269,ENTITY_0559,Incoming,Income
+TXN_01003,2026-10-06 15:19:49,300,,M-Pesa,,Funds received,ACCOUNT_0002,ENTITY_0002,Incoming,Income
+TXN_01021,2026-10-06 14:46:54,140,,M-Pesa,,Funds received,ACCOUNT_0350,ENTITY_0542,Incoming,Income
+TXN_01004,2026-10-06 13:43:54,140,,M-Pesa,,Funds received,ACCOUNT_0105,ENTITY_0010,Incoming,Income
+TXN_01018,2026-10-06 09:12:57,150,,M-Pesa,,Funds received,ACCOUNT_0269,ENTITY_0559,Incoming,Income
+TXN_01023,2026-10-06 02:20:23,300,,M-Pesa,,Funds received,ACCOUNT_0235,ENTITY_0435,Incoming,Income
+TXN_00998,2026-10-06 01:42:09,150,,M-Pesa,,Funds received,ACCOUNT_0227,ENTITY_0076,Incoming,Income
+TXN_01022,2026-10-06 01:10:48,150,,M-Pesa,,Funds received,ACCOUNT_0313,ENTITY_0045,Incoming,Income
+TXN_00997,2026-09-06 21:20:13,200,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00990,2026-08-06 14:11:21,300,,M-Pesa,,Funds received,ACCOUNT_0272,ENTITY_0190,Incoming,Income
+TXN_00989,2026-08-06 03:32:12,500,,M-Pesa,,Funds received,ACCOUNT_0272,ENTITY_0190,Incoming,Income
+TXN_00986,2026-08-06 01:33:18,350,,M-Pesa,,Funds received,ACCOUNT_0204,ENTITY_0503,Incoming,Income
+TXN_00988,2026-08-06 01:31:40,1000,,M-Pesa,,Funds received,ACCOUNT_0324,ENTITY_0234,Incoming,Income
+TXN_00985,2026-08-06 00:57:53,500,,M-Pesa,,Funds received,ACCOUNT_0204,ENTITY_0503,Incoming,Income
+TXN_00940,2026-07-06 13:58:40,200,,M-Pesa,,Funds received,ACCOUNT_0103,ENTITY_0148,Incoming,Income
+TXN_00944,2026-07-06 13:42:56,200,,M-Pesa,,Funds received,ACCOUNT_0332,ENTITY_0179,Incoming,Income
+TXN_00958,2026-07-06 13:15:04,200,,M-Pesa,,Funds received,ACCOUNT_0026,ENTITY_0261,Incoming,Income
+TXN_00968,2026-07-06 04:05:00,1000,,M-Pesa,,Funds received,ACCOUNT_0272,ENTITY_0190,Incoming,Income
+TXN_00943,2026-07-06 00:16:26,140,,M-Pesa,,Funds received,ACCOUNT_0349,ENTITY_0075,Incoming,Income
+TXN_00966,2026-07-06 00:13:53,200,,M-Pesa,,Funds received,ACCOUNT_0235,ENTITY_0435,Incoming,Income
+TXN_00925,2026-06-06 23:57:52,150,,M-Pesa,,Funds received,ACCOUNT_0032,ENTITY_0410,Incoming,Income
+TXN_00933,2026-06-06 18:18:25,200,,M-Pesa,,Funds received,ACCOUNT_0269,ENTITY_0559,Incoming,Income
+TXN_00924,2026-05-06 00:07:46,300,,M-Pesa,,Funds received,ACCOUNT_0010,ENTITY_0304,Incoming,Income
+TXN_00907,2026-03-06 16:30:22,130,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_00901,2026-03-06 14:45:28,140,,M-Pesa,,Funds received,ACCOUNT_0122,ENTITY_0437,Incoming,Income
+TXN_00909,2026-03-06 09:02:34,150,,M-Pesa,,Funds received,ACCOUNT_0402,ENTITY_0476,Incoming,Income
+TXN_00905,2026-03-06 08:39:36,40,,M-Pesa,,Funds received,ACCOUNT_0222,ENTITY_0451,Incoming,Income
+TXN_00887,2026-03-06 01:56:53,200,,M-Pesa,,Funds received,ACCOUNT_0002,ENTITY_0002,Incoming,Income
+TXN_00911,2026-03-06 01:49:42,220,,M-Pesa,,Funds received,ACCOUNT_0324,ENTITY_0234,Incoming,Income
+TXN_00906,2026-03-06 01:36:07,400,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_00886,2026-03-06 00:48:20,800,,M-Pesa,,Funds received,ACCOUNT_0332,ENTITY_0179,Incoming,Income
+TXN_00878,2026-02-06 22:02:40,150,,M-Pesa,,Funds received,ACCOUNT_0091,ENTITY_0488,Incoming,Income
+TXN_00873,2026-02-06 03:00:41,200,,M-Pesa,,Funds received,ACCOUNT_0105,ENTITY_0010,Incoming,Income
+TXN_00882,2026-02-06 03:00:03,200,,M-Pesa,,Funds received,ACCOUNT_0197,ENTITY_0218,Incoming,Income
+TXN_00879,2026-02-06 01:12:26,1400,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_00865,2026-01-06 19:53:19,550,,M-Pesa,,Funds received,ACCOUNT_0318,ENTITY_0089,Incoming,Income
+TXN_00862,2026-05-31 16:15:00,200,,M-Pesa,,Funds received,ACCOUNT_0279,ENTITY_0372,Incoming,Income
+TXN_00860,2026-05-31 15:47:40,200,,M-Pesa,,Funds received,ACCOUNT_0109,ENTITY_0014,Incoming,Income
+TXN_00863,2026-05-31 14:48:31,200,,M-Pesa,,Funds received,ACCOUNT_0340,ENTITY_0532,Incoming,Income
+TXN_00861,2026-05-31 00:48:10,720,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_00850,2026-05-30 15:34:32,550,,M-Pesa,,Funds received,ACCOUNT_0332,ENTITY_0179,Incoming,Income
+TXN_00849,2026-05-30 15:08:46,550,,M-Pesa,,Funds received,ACCOUNT_0027,ENTITY_0364,Incoming,Income
+TXN_00847,2026-05-30 09:25:59,300,,M-Pesa,,Funds received,ACCOUNT_0328,ENTITY_0281,Incoming,Income
+TXN_00848,2026-05-30 04:01:11,200,,M-Pesa,,Funds received,ACCOUNT_0031,ENTITY_0119,Incoming,Income
+TXN_00854,2026-05-30 04:00:21,500,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0335,Incoming,Income
+TXN_00851,2026-05-30 01:18:54,400,,M-Pesa,,Funds received,ACCOUNT_0317,ENTITY_0355,Incoming,Income
+TXN_00853,2026-05-30 00:49:26,300,,M-Pesa,,Funds received,ACCOUNT_0091,ENTITY_0488,Incoming,Income
+TXN_00842,2026-05-29 14:16:36,500,,M-Pesa,,Funds received,ACCOUNT_0286,ENTITY_0091,Incoming,Income
+TXN_00835,2026-05-29 04:25:10,600,,M-Pesa,,Funds received,ACCOUNT_0091,ENTITY_0488,Incoming,Income
+TXN_00839,2026-05-29 03:24:33,200,,M-Pesa,,Funds received,ACCOUNT_0086,ENTITY_0235,Incoming,Income
+TXN_00845,2026-05-29 03:15:51,800,,M-Pesa,,Funds received,ACCOUNT_0288,ENTITY_0421,Incoming,Income
+TXN_00823,2026-05-29 01:40:02,700,,M-Pesa,,Funds received,ACCOUNT_0378,ENTITY_0268,Incoming,Income
+TXN_00840,2026-05-29 01:26:17,300,,M-Pesa,,Funds received,ACCOUNT_0305,ENTITY_0054,Incoming,Income
+TXN_00836,2026-05-29 01:16:59,600,,M-Pesa,,Funds received,ACCOUNT_0256,ENTITY_0534,Incoming,Income
+TXN_00841,2026-05-29 00:28:17,200,,M-Pesa,,Funds received,ACCOUNT_0050,ENTITY_0489,Incoming,Income
+TXN_00821,2026-05-29 00:01:36,200,,M-Pesa,,Funds received,ACCOUNT_0044,ENTITY_0365,Incoming,Income
+TXN_00807,2026-05-28 12:28:29,150,,M-Pesa,,Funds received,ACCOUNT_0061,ENTITY_0060,Incoming,Income
+TXN_00811,2026-05-28 01:30:46,200,,M-Pesa,,Funds received,ACCOUNT_0095,ENTITY_0553,Incoming,Income
+TXN_00808,2026-05-28 01:07:51,200,,M-Pesa,,Funds received,ACCOUNT_0378,ENTITY_0268,Incoming,Income
+TXN_00805,2026-05-27 19:40:47,140,,M-Pesa,,Funds received,ACCOUNT_0165,ENTITY_0337,Incoming,Income
+TXN_00798,2026-05-27 14:34:50,200,,M-Pesa,,Funds received,ACCOUNT_0004,ENTITY_0196,Incoming,Income
+TXN_00782,2026-05-26 10:11:24,3500,,M-Pesa,,Funds received,ACCOUNT_0327,ENTITY_0221,Incoming,Income
+TXN_00796,2026-05-26 08:05:03,500,,M-Pesa,,Funds received,ACCOUNT_0402,ENTITY_0476,Incoming,Income
+TXN_00785,2026-05-26 00:06:22,250,,M-Pesa,,Funds received,ACCOUNT_0294,ENTITY_0182,Incoming,Income
+TXN_00781,2026-05-25 19:26:31,200,,M-Pesa,,Funds received,ACCOUNT_0309,ENTITY_0504,Incoming,Income
+TXN_00768,2026-05-24 01:35:24,200,,M-Pesa,,Funds received,ACCOUNT_0087,ENTITY_0017,Incoming,Income
+TXN_00762,2026-05-23 00:18:44,200,,M-Pesa,,Funds received,ACCOUNT_0036,ENTITY_0085,Incoming,Income
+TXN_00746,2026-05-22 23:31:48,200,,M-Pesa,,Funds received,ACCOUNT_0266,ENTITY_0212,Incoming,Income
+TXN_00753,2026-05-22 21:34:17,200,,M-Pesa,,Funds received,ACCOUNT_0330,ENTITY_0243,Incoming,Income
+TXN_00743,2026-05-21 15:29:24,300,,M-Pesa,,Funds received,ACCOUNT_0102,ENTITY_0127,Incoming,Income
+TXN_00733,2026-05-20 11:07:13,140,,M-Pesa,,Funds received,ACCOUNT_0212,ENTITY_0074,Incoming,Income
+TXN_00706,2026-05-20 10:09:39,240,,M-Pesa,,Funds received,ACCOUNT_0291,ENTITY_0521,Incoming,Income
+TXN_00708,2026-05-20 09:59:58,140,,M-Pesa,,Funds received,ACCOUNT_0246,ENTITY_0467,Incoming,Income
+TXN_00732,2026-05-20 07:27:35,200,,M-Pesa,,Funds received,ACCOUNT_0323,ENTITY_0042,Incoming,Income
+TXN_00734,2026-05-20 00:28:50,150,,M-Pesa,,Funds received,ACCOUNT_0340,ENTITY_0532,Incoming,Income
+TXN_00685,2026-05-18 21:23:35,150,,M-Pesa,,Funds received,ACCOUNT_0175,ENTITY_0219,Incoming,Income
+TXN_00684,2026-05-18 21:08:45,150,,M-Pesa,,Funds received,ACCOUNT_0175,ENTITY_0219,Incoming,Income
+TXN_00691,2026-05-18 19:29:16,150,,M-Pesa,,Funds received,ACCOUNT_0402,ENTITY_0476,Incoming,Income
+TXN_00683,2026-05-17 18:34:12,450,,M-Pesa,,Funds received,ACCOUNT_0212,ENTITY_0074,Incoming,Income
+TXN_00675,2026-05-17 18:26:41,150,,M-Pesa,,Funds received,ACCOUNT_0291,ENTITY_0521,Incoming,Income
+TXN_00681,2026-05-17 18:11:47,150,,M-Pesa,,Funds received,ACCOUNT_0316,ENTITY_0176,Incoming,Income
+TXN_00682,2026-05-17 17:57:05,150,,M-Pesa,,Funds received,ACCOUNT_0402,ENTITY_0476,Incoming,Income
+TXN_00680,2026-05-17 17:46:13,150,,M-Pesa,,Funds received,ACCOUNT_0362,ENTITY_0555,Incoming,Income
+TXN_00672,2026-05-16 19:59:39,250,,M-Pesa,,Funds received,ACCOUNT_0246,ENTITY_0467,Incoming,Income
+TXN_00671,2026-05-16 19:33:40,350,,M-Pesa,,Funds received,ACCOUNT_0112,ENTITY_0373,Incoming,Income
+TXN_00674,2026-05-16 19:30:42,250,,M-Pesa,,Funds received,ACCOUNT_0122,ENTITY_0437,Incoming,Income
+TXN_00670,2026-05-16 19:29:25,250,,M-Pesa,,Funds received,ACCOUNT_0291,ENTITY_0521,Incoming,Income
+TXN_00655,2026-05-15 17:39:24,50,,M-Pesa,,Funds received,ACCOUNT_0278,ENTITY_0129,Incoming,Income
+TXN_00669,2026-05-15 06:04:57,200,,M-Pesa,,Funds received,ACCOUNT_0226,ENTITY_0246,Incoming,Income
+TXN_00654,2026-05-15 02:55:52,300,,M-Pesa,,Funds received,ACCOUNT_0278,ENTITY_0129,Incoming,Income
+TXN_00651,2026-05-14 23:49:39,250,,M-Pesa,,Funds received,ACCOUNT_0396,ENTITY_0469,Incoming,Income
+TXN_00649,2026-05-14 23:33:44,250,,M-Pesa,,Funds received,ACCOUNT_0046,ENTITY_0353,Incoming,Income
+TXN_00653,2026-05-14 17:14:29,250,,M-Pesa,,Funds received,ACCOUNT_0038,ENTITY_0134,Incoming,Income
+TXN_00648,2026-05-14 16:46:09,700,,M-Pesa,,Funds received,ACCOUNT_0005,ENTITY_0047,Incoming,Income
+TXN_00652,2026-05-14 16:04:30,250,,M-Pesa,,Funds received,ACCOUNT_0072,ENTITY_0550,Incoming,Income
+TXN_00641,2026-11-05 19:29:16,200,,M-Pesa,,Funds received,ACCOUNT_0340,ENTITY_0532,Incoming,Income
+TXN_00635,2026-10-05 23:50:38,350,,M-Pesa,,Funds received,ACCOUNT_0353,ENTITY_0558,Incoming,Income
+TXN_00631,2026-10-05 22:36:45,350,,M-Pesa,,Funds received,ACCOUNT_0205,ENTITY_0338,Incoming,Income
+TXN_00634,2026-10-05 19:52:16,450,,M-Pesa,,Funds received,ACCOUNT_0192,ENTITY_0005,Incoming,Income
+TXN_00626,2026-08-05 23:39:39,600,,M-Pesa,,Funds received,ACCOUNT_0260,ENTITY_0015,Incoming,Income
+TXN_00625,2026-08-05 16:28:16,250,,M-Pesa,,Funds received,ACCOUNT_0064,ENTITY_0334,Incoming,Income
+TXN_00628,2026-08-05 00:39:43,550,,M-Pesa,,Funds received,ACCOUNT_0218,ENTITY_0237,Incoming,Income
+TXN_00627,2026-08-05 00:30:37,550,,M-Pesa,,Funds received,ACCOUNT_0218,ENTITY_0237,Incoming,Income
+TXN_00600,2026-07-05 21:25:01,90,,M-Pesa,,Funds received,ACCOUNT_0113,ENTITY_0265,Incoming,Income
+TXN_00610,2026-07-05 00:04:43,550,,M-Pesa,,Funds received,ACCOUNT_0273,ENTITY_0178,Incoming,Income
+TXN_00598,2026-06-05 19:15:29,1000,,M-Pesa,,Funds received,ACCOUNT_0035,ENTITY_0502,Incoming,Income
+TXN_00597,2026-06-05 00:06:23,900,,M-Pesa,,Funds received,ACCOUNT_0064,ENTITY_0334,Incoming,Income
+TXN_00588,2026-05-05 23:14:14,350,,M-Pesa,,Funds received,ACCOUNT_0123,ENTITY_0431,Incoming,Income
+TXN_00587,2026-05-05 19:41:18,200,,M-Pesa,,Funds received,ACCOUNT_0164,ENTITY_0506,Incoming,Income
+TXN_00592,2026-05-05 17:58:13,690,,M-Pesa,,Funds received,ACCOUNT_0008,ENTITY_0385,Incoming,Income
+TXN_00594,2026-05-05 17:47:08,550,,M-Pesa,,Funds received,ACCOUNT_0218,ENTITY_0237,Incoming,Income
+TXN_00593,2026-05-05 17:32:20,550,,M-Pesa,,Funds received,ACCOUNT_0218,ENTITY_0237,Incoming,Income
+TXN_00579,2026-04-05 21:15:41,350,,M-Pesa,,Funds received,ACCOUNT_0223,ENTITY_0395,Incoming,Income
+TXN_00586,2026-04-05 21:14:52,1000,,M-Pesa,,Funds received,ACCOUNT_0254,ENTITY_0446,Incoming,Income
+TXN_00584,2026-04-05 20:57:32,550,,M-Pesa,,Funds received,ACCOUNT_0236,ENTITY_0285,Incoming,Income
+TXN_00580,2026-04-05 20:46:41,300,,M-Pesa,,Funds received,ACCOUNT_0164,ENTITY_0506,Incoming,Income
+TXN_00585,2026-04-05 20:28:20,550,,M-Pesa,,Funds received,ACCOUNT_0254,ENTITY_0446,Incoming,Income
+TXN_00578,2026-03-05 01:05:25,550,,M-Pesa,,Funds received,ACCOUNT_0047,ENTITY_0128,Incoming,Income
+TXN_00576,2026-03-05 00:40:25,840,,M-Pesa,,Funds received,ACCOUNT_0050,ENTITY_0259,Incoming,Income
+TXN_00567,2026-02-05 01:13:08,550,,M-Pesa,,Funds received,ACCOUNT_0370,ENTITY_0067,Incoming,Income
+TXN_00557,2026-01-05 13:46:56,500,,M-Pesa,,Funds received,ACCOUNT_0056,ENTITY_0315,Incoming,Income
+TXN_00556,2026-01-05 13:37:35,140,,M-Pesa,,Funds received,ACCOUNT_0056,ENTITY_0315,Incoming,Income
+TXN_00555,2026-01-05 00:48:46,550,,M-Pesa,,Funds received,ACCOUNT_0056,ENTITY_0315,Incoming,Income
+TXN_00566,2026-01-05 00:43:15,1690,,M-Pesa,,Funds received,ACCOUNT_0240,ENTITY_0314,Incoming,Income
+TXN_00550,2026-04-30 12:55:46,550,,M-Pesa,,Funds received,ACCOUNT_0028,ENTITY_0096,Incoming,Income
+TXN_00549,2026-04-29 23:44:55,600,,M-Pesa,,Funds received,ACCOUNT_0395,ENTITY_0389,Incoming,Income
+TXN_00543,2026-04-28 19:23:27,550,,M-Pesa,,Funds received,ACCOUNT_0041,ENTITY_0420,Incoming,Income
+TXN_00524,2026-04-27 19:15:22,500,,M-Pesa,,Funds received,ACCOUNT_0113,ENTITY_0265,Incoming,Income
+TXN_00538,2026-04-27 19:09:18,500,,M-Pesa,,Funds received,ACCOUNT_0239,ENTITY_0020,Incoming,Income
+TXN_00525,2026-04-27 15:40:03,50,,M-Pesa,,Funds received,ACCOUNT_0308,ENTITY_0493,Incoming,Income
+TXN_00520,2026-04-26 21:23:44,19000,,M-Pesa,,Funds received,ACCOUNT_0339,ENTITY_0258,Incoming,Capital / Investment
+TXN_00515,2026-04-25 22:06:22,450,,M-Pesa,,Funds received,ACCOUNT_0342,ENTITY_0557,Incoming,Income
+TXN_00519,2026-04-25 20:29:21,150,,M-Pesa,,Funds received,ACCOUNT_0250,ENTITY_0374,Incoming,Income
+TXN_00506,2026-04-24 20:05:21,200,,M-Pesa,,Funds received,ACCOUNT_0201,ENTITY_0036,Incoming,Income
+TXN_00505,2026-04-24 19:21:12,400,,M-Pesa,,Funds received,ACCOUNT_0065,ENTITY_0423,Incoming,Income
+TXN_00503,2026-04-23 21:35:15,900,,M-Pesa,,Funds received,ACCOUNT_0296,ENTITY_0284,Incoming,Income
+TXN_00489,2026-04-20 10:59:09,150,,M-Pesa,,Funds received,ACCOUNT_0379,ENTITY_0533,Incoming,Income
+TXN_00469,2026-04-20 08:04:02,40,,M-Pesa,,Funds received,ACCOUNT_0384,ENTITY_0380,Incoming,Income
+TXN_00490,2026-04-20 07:30:01,550,,M-Pesa,,Funds received,ACCOUNT_0254,ENTITY_0446,Incoming,Income
+TXN_00467,2026-04-19 20:56:05,50,,M-Pesa,,Funds received,ACCOUNT_0384,ENTITY_0380,Incoming,Income
+TXN_00466,2026-04-19 18:45:15,50,,M-Pesa,,Funds received,ACCOUNT_0039,ENTITY_0455,Incoming,Income
+TXN_00462,2026-04-18 22:41:19,300,,M-Pesa,,Funds received,ACCOUNT_0292,ENTITY_0195,Incoming,Income
+TXN_00464,2026-04-18 15:09:06,200,,M-Pesa,,Funds received,ACCOUNT_0254,ENTITY_0446,Incoming,Income
+TXN_00452,2026-04-17 21:58:46,250,,M-Pesa,,Funds received,ACCOUNT_0013,ENTITY_0145,Incoming,Income
+TXN_00444,2026-04-17 20:47:40,50,,M-Pesa,,Funds received,ACCOUNT_0023,ENTITY_0038,Incoming,Income
+TXN_00447,2026-04-17 17:20:46,500,,M-Pesa,,Funds received,ACCOUNT_0384,ENTITY_0380,Incoming,Income
+TXN_00446,2026-04-17 13:57:55,350,,M-Pesa,,Funds received,ACCOUNT_0095,ENTITY_0553,Incoming,Income
+TXN_00453,2026-04-17 13:27:54,350,,M-Pesa,,Funds received,ACCOUNT_0229,ENTITY_0252,Incoming,Income
+TXN_00441,2026-04-15 20:35:52,600,,M-Pesa,,Funds received,ACCOUNT_0382,ENTITY_0461,Incoming,Income
+TXN_00437,2026-04-14 22:24:07,350,,M-Pesa,,Funds received,ACCOUNT_0260,ENTITY_0015,Incoming,Income
+TXN_00429,2026-04-14 19:53:33,1650,,M-Pesa,,Funds received,ACCOUNT_0336,ENTITY_0328,Incoming,Income
+TXN_00425,2026-04-13 20:33:54,450,,M-Pesa,,Funds received,ACCOUNT_0388,ENTITY_0059,Incoming,Income
+TXN_00414,2026-04-13 19:40:58,250,,M-Pesa,,Funds received,ACCOUNT_0396,ENTITY_0349,Incoming,Income
+TXN_00427,2026-04-13 17:39:15,140,,M-Pesa,,Funds received,ACCOUNT_0281,ENTITY_0191,Incoming,Income
+TXN_00415,2026-04-13 10:08:34,190,,M-Pesa,,Funds received,ACCOUNT_0363,ENTITY_0095,Incoming,Income
+TXN_00412,2026-12-04 20:23:44,500,,M-Pesa,,Funds received,ACCOUNT_0006,ENTITY_0260,Incoming,Income
+TXN_00413,2026-12-04 14:27:26,500,,M-Pesa,,Funds received,ACCOUNT_0281,ENTITY_0191,Incoming,Income
+TXN_00394,2026-11-04 21:15:09,300,,M-Pesa,,Funds received,ACCOUNT_0198,ENTITY_0343,Incoming,Income
+TXN_00392,2026-11-04 18:13:42,300,,M-Pesa,,Funds received,ACCOUNT_0336,ENTITY_0328,Incoming,Income
+TXN_00391,2026-11-04 18:10:01,700,,M-Pesa,,Funds received,ACCOUNT_0336,ENTITY_0328,Incoming,Income
+TXN_00405,2026-11-04 13:15:28,500,,M-Pesa,,Funds received,ACCOUNT_0006,ENTITY_0260,Incoming,Income
+TXN_00390,2026-11-04 12:47:44,550,,M-Pesa,,Funds received,ACCOUNT_0298,ENTITY_0061,Incoming,Income
+TXN_00384,2026-09-04 19:27:26,300,,M-Pesa,,Funds received,ACCOUNT_0174,ENTITY_0144,Incoming,Income
+TXN_00385,2026-09-04 15:55:26,350,,M-Pesa,,Funds received,ACCOUNT_0379,ENTITY_0533,Incoming,Income
+TXN_00374,2026-08-04 22:00:18,500,,M-Pesa,,Funds received,ACCOUNT_0267,ENTITY_0228,Incoming,Income
+TXN_00375,2026-08-04 16:29:46,350,,M-Pesa,,Funds received,ACCOUNT_0019,ENTITY_0441,Incoming,Income
+TXN_00361,2026-08-04 14:40:28,700,,M-Pesa,,Funds received,ACCOUNT_0354,ENTITY_0287,Incoming,Income
+TXN_00373,2026-08-04 12:37:45,550,,M-Pesa,,Funds received,ACCOUNT_0174,ENTITY_0144,Incoming,Income
+TXN_00363,2026-08-04 12:26:17,1560,,M-Pesa,,Funds received,ACCOUNT_0249,ENTITY_0464,Incoming,Income
+TXN_00352,2026-07-04 22:48:01,50,,M-Pesa,,Funds received,ACCOUNT_0292,ENTITY_0195,Incoming,Income
+TXN_00350,2026-07-04 22:38:05,350,,M-Pesa,,Funds received,ACCOUNT_0174,ENTITY_0144,Incoming,Income
+TXN_00341,2026-07-04 17:14:10,350,,M-Pesa,,Funds received,ACCOUNT_0343,ENTITY_0475,Incoming,Income
+TXN_00351,2026-07-04 17:06:59,790,,M-Pesa,,Funds received,ACCOUNT_0257,ENTITY_0107,Incoming,Income
+TXN_00353,2026-07-04 17:05:18,350,,M-Pesa,,Funds received,ACCOUNT_0379,ENTITY_0533,Incoming,Income
+TXN_00342,2026-07-04 16:42:48,200,,M-Pesa,,Funds received,ACCOUNT_0355,ENTITY_0383,Incoming,Income
+TXN_00340,2026-06-04 19:29:25,2050,,M-Pesa,,Funds received,ACCOUNT_0067,ENTITY_0313,Incoming,Income
+TXN_00324,2026-05-04 19:21:08,650,,M-Pesa,,Funds received,ACCOUNT_0260,ENTITY_0015,Incoming,Income
+TXN_00311,2026-03-04 19:15:37,50,,M-Pesa,,Funds received,ACCOUNT_0369,ENTITY_0452,Incoming,Income
+TXN_00309,2026-03-04 16:17:39,190,,M-Pesa,,Funds received,ACCOUNT_0360,ENTITY_0324,Incoming,Income
+TXN_00308,2026-03-04 16:01:53,500,,M-Pesa,,Funds received,ACCOUNT_0360,ENTITY_0324,Incoming,Income
+TXN_00306,2026-02-04 21:29:48,200,,M-Pesa,,Funds received,ACCOUNT_0393,ENTITY_0339,Incoming,Income
+TXN_00304,2026-01-04 00:12:02,1550,,M-Pesa,,Funds received,ACCOUNT_0331,ENTITY_0266,Incoming,Income
+TXN_00296,2026-03-31 21:53:58,500,,M-Pesa,,Funds received,ACCOUNT_0024,ENTITY_0177,Incoming,Income
+TXN_00294,2026-03-31 16:51:49,200,,M-Pesa,,Funds received,ACCOUNT_0213,ENTITY_0131,Incoming,Income
+TXN_00276,2026-03-29 16:35:31,10,,M-Pesa,,Funds received,ACCOUNT_0007,ENTITY_0499,Incoming,Income
+TXN_00253,2026-03-28 19:55:51,450,,M-Pesa,,Funds received,ACCOUNT_0285,ENTITY_0523,Incoming,Income
+TXN_00255,2026-03-28 18:06:13,300,,M-Pesa,,Funds received,ACCOUNT_0049,ENTITY_0072,Incoming,Income
+TXN_00245,2026-03-27 21:48:09,300,,M-Pesa,,Funds received,ACCOUNT_0274,ENTITY_0305,Incoming,Income
+TXN_00228,2026-03-24 18:04:50,450,,M-Pesa,,Funds received,ACCOUNT_0329,ENTITY_0356,Incoming,Income
+TXN_00227,2026-03-24 15:56:50,650,,M-Pesa,,Funds received,ACCOUNT_0385,ENTITY_0480,Incoming,Income
+TXN_00224,2026-03-24 15:42:37,550,,M-Pesa,,Funds received,ACCOUNT_0363,ENTITY_0095,Incoming,Income
+TXN_00209,2026-03-22 21:55:03,450,,M-Pesa,,Funds received,ACCOUNT_0042,ENTITY_0019,Incoming,Income
+TXN_00213,2026-03-22 18:47:29,250,,M-Pesa,,Funds received,ACCOUNT_0052,ENTITY_0052,Incoming,Income
+TXN_00216,2026-03-22 18:17:13,310,,M-Pesa,,Funds received,ACCOUNT_0360,ENTITY_0515,Incoming,Income
+TXN_00210,2026-03-22 14:17:39,450,,M-Pesa,,Funds received,ACCOUNT_0066,ENTITY_0043,Incoming,Income
+TXN_00215,2026-03-22 00:12:12,550,,M-Pesa,,Funds received,ACCOUNT_0098,ENTITY_0386,Incoming,Income
+TXN_00206,2026-03-21 16:10:17,200,,M-Pesa,,Funds received,ACCOUNT_0215,ENTITY_0398,Incoming,Income
+TXN_00197,2026-03-20 21:21:22,550,,M-Pesa,,Funds received,ACCOUNT_0359,ENTITY_0086,Incoming,Income
+TXN_00195,2026-03-19 22:08:52,350,,M-Pesa,,Funds received,ACCOUNT_0356,ENTITY_0142,Incoming,Income
+TXN_00192,2026-03-19 20:04:52,350,,M-Pesa,,Funds received,ACCOUNT_0013,ENTITY_0145,Incoming,Income
+TXN_00184,2026-03-19 19:36:02,550,,M-Pesa,,Funds received,ACCOUNT_0282,ENTITY_0409,Incoming,Income
+TXN_00193,2026-03-19 18:51:55,50,,M-Pesa,,Funds received,ACCOUNT_0171,ENTITY_0397,Incoming,Income
+TXN_00194,2026-03-19 18:46:58,300,,M-Pesa,,Funds received,ACCOUNT_0213,ENTITY_0131,Incoming,Income
+TXN_00191,2026-03-19 18:06:53,300,,M-Pesa,,Funds received,ACCOUNT_0045,ENTITY_0445,Incoming,Income
+TXN_00196,2026-03-19 10:43:30,350,,M-Pesa,,Funds received,ACCOUNT_0334,ENTITY_0248,Incoming,Income
+TXN_00182,2026-03-18 22:54:28,550,,M-Pesa,,Funds received,ACCOUNT_0220,ENTITY_0278,Incoming,Income
+TXN_00183,2026-03-18 17:53:18,550,,M-Pesa,,Funds received,ACCOUNT_0385,ENTITY_0329,Incoming,Income
+TXN_00177,2026-03-17 18:52:53,50,,M-Pesa,,Funds received,ACCOUNT_0071,ENTITY_0169,Incoming,Income
+TXN_00176,2026-03-17 18:37:09,400,,M-Pesa,,Funds received,ACCOUNT_0071,ENTITY_0169,Incoming,Income
+TXN_00165,2026-03-17 17:18:07,550,,M-Pesa,,Funds received,ACCOUNT_0068,ENTITY_0172,Incoming,Income
+TXN_00164,2026-03-17 15:11:18,500,,M-Pesa,,Funds received,ACCOUNT_0168,ENTITY_0426,Incoming,Income
+TXN_00163,2026-03-16 22:01:59,150,,M-Pesa,,Funds received,ACCOUNT_0024,ENTITY_0177,Incoming,Income
+TXN_00162,2026-03-16 18:10:38,200,,M-Pesa,,Funds received,ACCOUNT_0001,ENTITY_0088,Incoming,Income
+TXN_00161,2026-03-16 08:45:15,140,,M-Pesa,,Funds received,ACCOUNT_0397,ENTITY_0205,Incoming,Income
+TXN_00160,2026-03-16 00:12:36,450,,M-Pesa,,Funds received,ACCOUNT_0292,ENTITY_0195,Incoming,Income
+TXN_00155,2026-03-15 17:01:09,550,,M-Pesa,,Funds received,ACCOUNT_0229,ENTITY_0252,Incoming,Income
+TXN_00153,2026-03-14 19:04:54,300,,M-Pesa,,Funds received,ACCOUNT_0104,ENTITY_0494,Incoming,Income
+TXN_00154,2026-03-14 16:13:04,150,,M-Pesa,,Funds received,ACCOUNT_0399,ENTITY_0316,Incoming,Income
+TXN_00149,2026-03-14 15:15:30,550,,M-Pesa,,Funds received,ACCOUNT_0226,ENTITY_0485,Incoming,Income
+TXN_00150,2026-03-14 13:30:30,140,,M-Pesa,,Funds received,ACCOUNT_0199,ENTITY_0171,Incoming,Income
+TXN_00148,2026-03-13 19:54:58,150,,M-Pesa,,Funds received,ACCOUNT_0077,ENTITY_0528,Incoming,Income
+TXN_00147,2026-03-13 13:45:51,550,,M-Pesa,,Funds received,ACCOUNT_0080,ENTITY_0171,Incoming,Income
+TXN_00145,2026-03-13 00:54:54,1050,,M-Pesa,,Funds received,ACCOUNT_0282,ENTITY_0409,Incoming,Income
+TXN_00141,2026-12-03 19:30:05,550,,M-Pesa,,Funds received,ACCOUNT_0336,ENTITY_0328,Incoming,Income
+TXN_00143,2026-12-03 17:03:47,300,,M-Pesa,,Funds received,ACCOUNT_0276,ENTITY_0549,Incoming,Income
+TXN_00140,2026-11-03 22:06:10,480,,M-Pesa,,Funds received,ACCOUNT_0283,ENTITY_0509,Incoming,Income
+TXN_00136,2026-11-03 20:39:00,150,,M-Pesa,,Funds received,ACCOUNT_0365,ENTITY_0087,Incoming,Income
+TXN_00137,2026-11-03 19:31:39,300,,M-Pesa,,Funds received,ACCOUNT_0062,ENTITY_0186,Incoming,Income
+TXN_00139,2026-11-03 19:20:22,300,,M-Pesa,,Funds received,ACCOUNT_0074,ENTITY_0012,Incoming,Income
+TXN_00138,2026-11-03 16:25:16,550,,M-Pesa,,Funds received,ACCOUNT_0397,ENTITY_0205,Incoming,Income
+TXN_00128,2026-09-03 21:07:19,60,,M-Pesa,,Funds received,ACCOUNT_0283,ENTITY_0509,Incoming,Income
+TXN_00133,2026-09-03 20:07:07,200,,M-Pesa,,Funds received,ACCOUNT_0077,ENTITY_0528,Incoming,Income
+TXN_00118,2026-09-03 16:45:49,250,,M-Pesa,,Funds received,ACCOUNT_0282,ENTITY_0409,Incoming,Income
+TXN_00126,2026-09-03 16:18:49,600,,M-Pesa,,Funds received,ACCOUNT_0210,ENTITY_0130,Incoming,Income
+TXN_00130,2026-09-03 15:50:43,200,,M-Pesa,,Funds received,ACCOUNT_0060,ENTITY_0342,Incoming,Income
+TXN_00125,2026-09-03 15:47:48,150,,M-Pesa,,Funds received,ACCOUNT_0213,ENTITY_0131,Incoming,Income
+TXN_00124,2026-09-03 15:34:45,550,,M-Pesa,,Funds received,ACCOUNT_0213,ENTITY_0131,Incoming,Income
+TXN_00127,2026-09-03 14:57:28,750,,M-Pesa,,Funds received,ACCOUNT_0373,ENTITY_0470,Incoming,Income
+TXN_00129,2026-09-03 13:58:34,480,,M-Pesa,,Funds received,ACCOUNT_0374,ENTITY_0434,Incoming,Income
+TXN_00132,2026-09-03 13:05:04,300,,M-Pesa,,Funds received,ACCOUNT_0399,ENTITY_0316,Incoming,Income
+TXN_00131,2026-09-03 12:41:31,550,,M-Pesa,,Funds received,ACCOUNT_0329,ENTITY_0356,Incoming,Income
+TXN_00117,2026-09-03 11:50:00,520,,M-Pesa,,Funds received,ACCOUNT_0021,ENTITY_0050,Incoming,Income
+TXN_00123,2026-09-03 10:08:22,140,,M-Pesa,,Funds received,ACCOUNT_0390,ENTITY_0024,Incoming,Income
+TXN_00116,2026-08-03 21:46:07,130,,M-Pesa,,Funds received,ACCOUNT_0119,ENTITY_0516,Incoming,Income
+TXN_00114,2026-07-03 22:26:05,700,,M-Pesa,,Funds received,ACCOUNT_0011,ENTITY_0037,Incoming,Income
+TXN_00110,2026-07-03 22:17:44,500,,M-Pesa,,Funds received,ACCOUNT_0201,ENTITY_0036,Incoming,Income
+TXN_00113,2026-07-03 22:04:13,550,,M-Pesa,,Funds received,ACCOUNT_0292,ENTITY_0195,Incoming,Income
+TXN_00115,2026-07-03 18:04:38,200,,M-Pesa,,Funds received,ACCOUNT_0085,ENTITY_0242,Incoming,Income
+TXN_00109,2026-06-03 20:05:28,350,,M-Pesa,,Funds received,ACCOUNT_0347,ENTITY_0187,Incoming,Income
+TXN_00108,2026-06-03 19:36:06,460,,M-Pesa,,Funds received,ACCOUNT_0319,ENTITY_0552,Incoming,Income
+TXN_00104,2026-05-03 07:15:28,260,,M-Pesa,,Funds received,ACCOUNT_0390,ENTITY_0024,Incoming,Income
+TXN_00103,2026-04-03 18:05:49,200,,M-Pesa,,Funds received,ACCOUNT_0094,ENTITY_0125,Incoming,Income
+TXN_00102,2026-04-03 17:27:49,150,,M-Pesa,,Funds received,ACCOUNT_0329,ENTITY_0356,Incoming,Income
+TXN_00100,2026-04-03 16:08:22,1750,,M-Pesa,,Funds received,ACCOUNT_0326,ENTITY_0262,Incoming,Income
+TXN_00099,2026-04-03 10:37:58,1290,,M-Pesa,,Funds received,ACCOUNT_0249,ENTITY_0464,Incoming,Income
+TXN_00077,2026-02-25 09:42:45,550,,M-Pesa,,Funds received,ACCOUNT_0315,ENTITY_0358,Incoming,Income
+TXN_00075,2026-02-24 20:15:34,550,,M-Pesa,,Funds received,ACCOUNT_0090,ENTITY_0124,Incoming,Income
+TXN_00076,2026-02-24 15:17:31,350,,M-Pesa,,Funds received,ACCOUNT_0089,ENTITY_0422,Incoming,Income
+TXN_00064,2026-02-23 17:23:43,650,,M-Pesa,,Funds received,ACCOUNT_0092,ENTITY_0034,Incoming,Income
+TXN_00059,2026-02-22 21:04:19,140,,M-Pesa,,Funds received,ACCOUNT_0335,ENTITY_0217,Incoming,Income
+TXN_00062,2026-02-22 19:49:29,350,,M-Pesa,,Funds received,ACCOUNT_0273,ENTITY_0240,Incoming,Income
+TXN_00058,2026-02-22 12:58:00,1790,,M-Pesa,,Funds received,ACCOUNT_0249,ENTITY_0464,Incoming,Income
+TXN_00063,2026-02-22 10:56:40,1990,,M-Pesa,,Funds received,ACCOUNT_0372,ENTITY_0210,Incoming,Income
+TXN_00061,2026-02-22 01:06:38,550,,M-Pesa,,Funds received,ACCOUNT_0319,ENTITY_0552,Incoming,Income
+TXN_00050,2026-02-19 18:52:42,1000,,M-Pesa,,Funds received,ACCOUNT_0043,ENTITY_0008,Incoming,Income
+TXN_00042,2026-02-18 21:27:14,1100,,M-Pesa,,Funds received,ACCOUNT_0079,ENTITY_0448,Incoming,Income
+TXN_00041,2026-02-18 21:12:29,650,,M-Pesa,,Funds received,ACCOUNT_0079,ENTITY_0448,Incoming,Income
+TXN_00036,2026-02-18 21:02:54,650,,M-Pesa,,Funds received,ACCOUNT_0289,ENTITY_0121,Incoming,Income
+TXN_00040,2026-02-18 21:02:06,1240,,M-Pesa,,Funds received,ACCOUNT_0079,ENTITY_0448,Incoming,Income
+TXN_00031,2026-02-16 16:32:06,550,,M-Pesa,,Funds received,ACCOUNT_0193,ENTITY_0336,Incoming,Income
+TXN_00029,2026-02-16 16:29:55,140,,M-Pesa,,Funds received,ACCOUNT_0397,ENTITY_0205,Incoming,Income
+TXN_00030,2026-02-16 14:24:18,140,,M-Pesa,,Funds received,ACCOUNT_0057,ENTITY_0009,Incoming,Income
+TXN_00013,2026-02-16 14:23:14,140,,M-Pesa,,Funds received,ACCOUNT_0057,ENTITY_0250,Incoming,Income
+TXN_00027,2026-02-16 13:16:52,90,,M-Pesa,,Funds received,ACCOUNT_0070,ENTITY_0189,Incoming,Income
+TXN_00012,2026-02-15 21:23:45,50,,M-Pesa,,Funds received,ACCOUNT_0299,ENTITY_0535,Incoming,Income
+TXN_00010,2026-02-13 19:37:05,300,,M-Pesa,,Funds received,ACCOUNT_0051,ENTITY_0029,Incoming,Income
+TXN_00009,2026-02-13 01:27:26,1000,,M-Pesa,,Funds received,ACCOUNT_0200,ENTITY_0505,Incoming,Income
+TXN_00006,2026-02-13 00:42:47,1100,,M-Pesa,,Funds received,ACCOUNT_0070,ENTITY_0189,Incoming,Income
+TXN_00008,2026-02-13 00:28:47,550,,M-Pesa,,Funds received,ACCOUNT_0397,ENTITY_0205,Incoming,Income
+TXN_00007,2026-02-13 00:13:55,550,,M-Pesa,,Funds received,ACCOUNT_0397,ENTITY_0205,Incoming,Income
+TXN_00005,2026-12-02 19:47:54,600,,M-Pesa,,Funds received,ACCOUNT_0057,ENTITY_0009,Incoming,Income
+TXN_00002,2026-12-02 19:13:54,400,,M-Pesa,,Funds received,ACCOUNT_0174,ENTITY_0144,Incoming,Income
+TXN_00001,2026-12-02 19:09:13,1650,,M-Pesa,,Funds received,ACCOUNT_0249,ENTITY_0464,Incoming,Income
+TXN_00003,2026-12-02 15:02:22,350,,M-Pesa,,Funds received,ACCOUNT_0358,ENTITY_0021,Incoming,Income
+TXN_00004,2026-12-02 01:26:43,550,,M-Pesa,,Funds received,ACCOUNT_0057,ENTITY_0009,Incoming,Income

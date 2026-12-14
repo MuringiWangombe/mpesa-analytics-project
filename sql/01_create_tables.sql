@@ -1,19 +1,21 @@
-CREATE TABLE users (
-    user_id SERIAL PRIMARY KEY,
-    full_name TEXT NOT NULL,
-    phone_number TEXT UNIQUE NOT NULL,
-    created_at DATE DEFAULT CURRENT_DATE
+-- mpesa transaction table for till 
+
+CREATE TABLE mpesa_transactions_till (
+    transaction_id SERIAL PRIMARY KEY,
+    receipt_no VARCHAR,
+    completion_time TIMESTAMP,
+    details TEXT,
+    transaction_status VARCHAR,
+    paid_in NUMERIC,
+    withdrawn NUMERIC,
+    balance NUMERIC
 );
 
 
-CREATE TABLE transactions (
-    transaction_id SERIAL PRIMARY KEY,
-    sender_id INT NOT NULL,
-    receiver_id INT NOT NULL,
-    amount INT NOT NULL,
-    channel TEXT,
-    transaction_date DATE DEFAULT CURRENT_DATE,
+-- account owner mapping table for same organzations with different account names to standard
 
-    FOREIGN KEY (sender_id) REFERENCES users(user_id),
-    FOREIGN KEY (receiver_id) REFERENCES users(user_id)
+CREATE TABLE account_owner_mapping(
+mapping_id SERIAL PRIMARY KEY,
+match_pattern VARCHAR(255) NOT NULL UNIQUE,
+matched_entity VARCHAR(255) NOT NULL
 );
