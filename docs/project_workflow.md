@@ -1,94 +1,141 @@
-# Project Limitations
+# M-Pesa Business Analytics
 
-## 1. Overview
+## Project Overview
 
-This project uses M-Pesa transaction records to analyse business financial activity and customer behaviour.
+This project originated from a need to better understand and manage the financial activity of a small business through its M-Pesa transaction records. Rather than relying solely on manually reviewing transaction statements, I developed an analytical process to extract, organise and analyse the available financial data.
 
-However, the insights generated are subject to certain limitations arising from the source data, the level of detail available in transaction descriptions, and the assumptions used when classifying transactions.
+The process brings together transaction records from personal M-Pesa statements and business TILL records, using Python and PostgreSQL to clean, standardise and prepare the data for analysis. The resulting insights are presented through interactive Power BI dashboards.
 
-This document highlights these limitations to provide context when interpreting the results and to clarify the scope of the analysis.
+The primary objective is to improve visibility into business financial activity, understand transaction patterns, and analyse customer behaviour using transaction-level data.
 
-## 2. Source Data Limitations
+## Project Objectives
 
-The analysis uses transaction records obtained from personal M-Pesa statements and business TILL records. These sources provide different types of transaction information and may vary in the fields, descriptions and attributes available.
+- Integrate transaction data from multiple M-Pesa sources.
+- Extract, clean and prepare raw transaction records for analysis.
+- Standardise transaction descriptions and entities.
+- Classify transactions according to their financial treatment.
+- Analyse business income, expenditure and transaction activity.
+- Understand customer activity and identify repeat customers.
+- Present findings through interactive Power BI reports.
 
-Although the extraction and cleaning processes standardise the records into a consistent structure, standardisation does not eliminate all differences between the original sources. Some transaction details may still be unavailable or presented differently, which can affect how individual transactions are interpreted and classified.
+## Technology Stack
 
-The extraction and transformation processes documented in this project are based on M-Pesa statement formats available up to 31 October 2026. Safaricom may change its statement formats or the information provided in future versions. Such changes may require adjustments to the extraction and cleaning processes to maintain compatibility with the source files.
+| Technology | Purpose |
+|---|---|
+| Python | Data extraction and cleaning |
+| PostgreSQL | Data storage, integration and transformation |
+| SQL | Exploratory analysis, data modelling and analytical queries |
+| Power BI | Data visualisation and business intelligence |
+| Git and GitHub | Version control and project documentation |
 
-## 3. Transaction Description Limitations
+## Project Workflow
 
-Transaction descriptions do not always contain sufficient information to establish the actual purpose of a transaction.
+The project uses a hybrid ETL/ELT data processing pipeline, combining Python-based extraction and initial data preparation with SQL-based integration and transformation in PostgreSQL.
 
-Some descriptions may identify an account or recipient without explaining why the transaction occurred.
+1. **Data extraction:** Transaction records are extracted from M-Pesa statement files and business TILL exports.
+2. **Data cleaning:** Python is used to extract, clean and prepare transaction records.
+3. **Data integration:** PostgreSQL combines the transaction datasets into a unified structure.
+4. **Data transformation:** SQL is used to parse transaction descriptions, extract relevant attributes and prepare analytical datasets.
+5. **Entity standardisation and classification:** Mapping rules are applied to standardise entities and assign financial treatments.
+6. **Exploratory analysis:** SQL is used to investigate transaction patterns and answer business questions.
+7. **Business intelligence:** Power BI dashboards present financial and customer metrics.
 
-As a result, not all transactions can be assigned a definitive financial category.
+For more detail, see [Project Workflow](docs/project_workflow.md) and [Data Architecture](docs/data_architecture.md).
 
-## 4. Classification Limitations
+## Analytical Outputs
 
-Transaction classification relies on predefined mapping rules and the information available in each record.
+The Power BI reporting component includes:
 
-While mapping improves consistency, it cannot resolve every ambiguity in the source data.
+- **Income Analysis:** Analysis of incoming transactions, received amounts and income patterns.
+- **Expense Analysis:** Analysis of outgoing transactions, expenditure patterns and transaction categories.
+- **Expense Details:** Transaction-level expenditure analysis.
+- **Customer Metrics:** Customer activity, unique customers, repeat customers, average transaction amounts and transaction patterns.
 
-Some transactions therefore remain classified as **Unknown**.
+### Dashboard Previews
 
-This is an intentional classification decision. Assigning a financial purpose without sufficient supporting information could introduce inaccuracies into the analysis.
+#### Income Analysis
 
-The Unknown classification should not automatically be interpreted as an error or an incomplete transformation.
+![Income Analysis](powerbi/screenshots/income.png)
 
-## 5. Entity and Customer Identification
+#### Expense Analysis
 
-Customer-level analysis relies on the ability to identify and standardise entities across transaction records.
+![Expense Analysis](powerbi/screenshots/expense.png)
 
-Variations in names, descriptions and available account information may affect entity matching.
+#### Expense Details
 
-Consequently:
+![Expense Details](powerbi/screenshots/expense_details.png)
 
-- Some records may not be confidently associated with an existing customer.
-- Different descriptions may refer to the same entity.
-- The number of identifiable customers may not represent the complete customer base.
-- Repeat customer metrics depend on the reliability of entity matching.
+#### Customer Metrics
 
-Customer metrics should therefore be interpreted in the context of the available transaction identifiers.
+![Customer Metrics](powerbi/screenshots/customer_metrics.png)
 
-## 6. Financial Interpretation
+## Repository Structure
 
-Not every movement of money represents income or expenditure.
+```text
+mpesa-analytics-project/
+│
+├── data/
+│   └── public/
+│       ├── incoming_transactions_public.csv
+│       └── outgoing_transactions_public.csv
+│
+├── docs/
+│   ├── data_architecture.md
+│   ├── project_workflow.md
+│   ├── analytical_methodology.md
+│   ├── data_dictionary.md
+│   └── project_limitations.md
+│
+├── powerbi/
+│   ├── Dashboard/
+│   │   └── Analytics_report_public.pbix
+│   └── screenshots/
+│
+├── python/
+│   ├── data_extraction.py
+│   └── clean_transaction_data.py
+│
+├── sql/
+│   ├── 01_create_tables.sql
+│   ├── 02_EDA.sql
+│   ├── 02_unified_transactions.sql
+│   ├── 03_Business_Questions.sql
+│   ├── 04_entity_mapping.sql
+│   ├── 05_exploratory_analysis.sql
+│   └── 06_public_database.sql
+│
+├── .gitignore
+└── README.md
+```
 
-Internal transfers, capital movements and transaction charges require different financial treatments.
+## Project Documentation
 
-Incorrectly interpreting these movements could result in double-counting or misleading financial totals.
+The `docs/` directory contains supporting documentation covering the project's technical architecture, processing workflow and analytical decisions.
 
-The project applies classification rules to distinguish these activities, but the results remain dependent on the accuracy of the underlying rules and source information.
+| Document | Description |
+|---|---|
+| [Data Architecture](docs/data_architecture.md) | System architecture, components and technology responsibilities |
+| [Project Workflow](docs/project_workflow.md) | End-to-end data processing pipeline |
+| [Analytical Methodology](docs/analytical_methodology.md) | Data integration, transformation, classification and analysis methods |
+| [Data Dictionary](docs/data_dictionary.md) | Database objects, fields, classifications and Power BI measures |
+| [Project Limitations](docs/project_limitations.md) | Data constraints, assumptions and interpretation considerations |
 
-The reports should therefore be interpreted as transaction-based financial analysis rather than a complete accounting statement or audited financial report.
+## Data Privacy
 
-## 7. Scope of Analysis
+The project uses financial transaction records, which may contain sensitive personal and business information.
 
-The project focuses on transaction-level financial activity and customer behaviour.
+The public portfolio version uses anonymised datasets. Original transaction statements, customer identifiers, account numbers, phone numbers and other sensitive financial details are excluded from the public repository and published Power BI report.
 
-It does not independently establish:
+## Project Scope
 
-- Profitability after all operating costs.
-- Outstanding customer balances.
-- Complete business cash flow across financial institutions.
-- Customer demographics or purchasing motivations.
-- The purpose of every individual transaction.
+The project focuses on transaction-level financial analysis and customer behaviour using M-Pesa data.
 
-These areas require additional information beyond the transaction records currently available.
+The accuracy of the resulting insights depends on the completeness of transaction records, the consistency of transaction descriptions and the reliability of the classification rules applied.
 
-## 8. Data Privacy
+The analysis does not constitute a complete accounting statement or audited financial report. For further details, see [Project Limitations](docs/project_limitations.md).
 
-M-Pesa transaction records contain personally identifiable information and sensitive financial details.
+## Author
 
-The public portfolio version should use anonymised datasets.
+**Mary Muringi Wang’ombe**
 
-Original statements, customer identifiers, account numbers, phone numbers and other sensitive information should not be exposed in the public repository or published Power BI report.
-
-## 9. Interpretation of Results
-
-The dashboards provide analytical visibility into the available transaction data.
-
-The results should be interpreted with consideration for source data limitations, classification assumptions and the scope of the project.
-
-The objective is to provide a structured and transparent view of business transaction activity, rather than imply that every financial movement has been conclusively explained.
+GitHub: [MuringiWangombe](https://github.com/MuringiWangombe)
